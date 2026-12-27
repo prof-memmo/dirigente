@@ -32,7 +32,9 @@
       playlistArea: null,
       el: new Audio(),
       speechChunks: [],
-      speechIdx: 0
+      speechIdx: 0,
+      speechCharOffset: 0,
+      speechToken: 0
     }
   };
 
@@ -212,14 +214,24 @@
   }
 
   // ---------------- AUDIO INTEGRATO PER OGNI SCHEDA E MAPPA ----------------
+  function fmtSec(sec) {
+    if (!Number.isFinite(sec) || sec < 0) return "0:00";
+    const m = Math.floor(sec / 60);
+    const s = Math.floor(sec % 60);
+    return `${m}:${String(s).padStart(2, "0")}`;
+  }
+
   function stopAudio(hideMini = false) {
     const a = state.audio;
+    a.speechToken += 1;
     a.el.pause();
     if ("speechSynthesis" in window) window.speechSynthesis.cancel();
     a.playing = false;
     if (hideMini) {
       a.activeId = null;
       a.playlistArea = null;
+      a.speechIdx = 0;
+      a.speechCharOffset = 0;
       $("miniPlayer").classList.add("hidden");
       document.body.classList.remove("has-mini-player");
     }
@@ -227,11 +239,11 @@
   }
 
   function splitChunks(text) {
-    const raw = text.split(/(?<=[.!?])\s+/);
+    const raw = String(text || "").split(/(?<=[.!?;:])\s+/);
     const out = [];
     let buf = "";
     for (const s of raw) {
-      if ((buf + " " + s).length > 220 && buf) { out.push(buf.trim()); buf = s; }
+      if ((buf + " " + s).length > 115 && buf) { out.push(buf.trim()); buf = s; }
       else buf = (buf + " " + s).trim();
     }
     if (buf) out.push(buf);
@@ -242,7 +254,9 @@
     if (!("speechSynthesis" in window)) return null;
     const vs = window.speechSynthesis.getVoices() || [];
     return (
-      vs.find(v => /it[-_]IT/i.test(v.lang) && /neural|enhanced|premium|federica|luca|alice/i.test(v.name)) ||
+      vs.find(v => /it[-_]IT/i.test(v.lang) && /giuseppe|diego|luca|cosimo|paolo|marco|male/i.test(v.name) && /neural|enhanced|premium|natural/i.test(v.name)) ||
+      vs.find(v => /it[-_]IT/i.test(v.lang) && /giuseppe|diego|luca|cosimo|paolo|marco|male/i.test(v.name)) ||
+      vs.find(v => /it[-_]IT/i.test(v.lang) && /neural|enhanced|premium/i.test(v.name)) ||
       vs.find(v => /it[-_]IT/i.test(v.lang)) ||
       vs.find(v => /^it/i.test(v.lang)) ||
       null
@@ -253,21 +267,43 @@
     const a = state.audio;
     if (!a.playing || a.speechIdx >= a.speechChunks.length) {
       if (a.playing && a.playlistArea) playNextScheda();
-      else { a.playing = false; syncAudioUI(); }
+      else { a.playing = false; a.speechIdx = 0; a.speechCharOffset = 0; syncAudioUI(); }
       return;
     }
-    const u = new SpeechSynthesisUtterance(a.speechChunks[a.speechIdx]);
+    const fullText = a.speechChunks[a.speechIdx] || "";
+    const baseOffset = Math.min(a.speechCharOffset || 0, Math.max(0, fullText.length - 1));
+    const sliceText = fullText.slice(baseOffset).trim();
+    if (!sliceText) {
+      a.speechIdx += 1;
+      a.speechCharOffset = 0;
+      speakChunk();
+      return;
+    }
+    const myToken = ++a.speechToken;
+    const u = new SpeechSynthesisUtterance(sliceText);
     u.lang = "it-IT";
     u.rate = a.speed;
+    u.pitch = 0.92;
     const voice = pickItalianVoice();
     if (voice) u.voice = voice;
+    u.onboundary = (ev) => {
+      if (myToken !== a.speechToken || !a.playing) return;
+      if (typeof ev.charIndex === "number") {
+        a.speechCharOffset = baseOffset + ev.charIndex;
+      }
+    };
     u.onend = () => {
-      if (!a.playing) return;
+      if (myToken !== a.speechToken || !a.playing) return;
       a.speechIdx += 1;
+      a.speechCharOffset = 0;
       syncAudioUI();
       speakChunk();
     };
-    u.onerror = () => { a.playing = false; syncAudioUI(); };
+    u.onerror = () => {
+      if (myToken !== a.speechToken) return;
+      a.playing = false;
+      syncAudioUI();
+    };
     window.speechSynthesis.speak(u);
   }
 
@@ -279,6 +315,8 @@
     const a = state.audio;
     a.activeId = id;
     a.playlistArea = playlistArea;
+    a.speechIdx = 0;
+    a.speechCharOffset = 0;
     $("miniPlayer").classList.remove("hidden");
     document.body.classList.add("has-mini-player");
 
@@ -286,6 +324,7 @@
     if (url) {
       a.engine = "html5";
       a.el.src = url;
+      a.el.currentTime = 0;
       a.el.playbackRate = a.speed;
       try { await a.el.play(); a.playing = true; }
       catch (_) { a.engine = "speech"; }
@@ -296,6 +335,7 @@
     if (a.engine === "speech") {
       a.speechChunks = splitChunks(sc.podcast_script);
       a.speechIdx = 0;
+      a.speechCharOffset = 0;
       a.playing = true;
       if ("speechSynthesis" in window) {
         window.speechSynthesis.cancel();
@@ -315,8 +355,49 @@
       if (a.playing) { a.el.pause(); a.playing = false; }
       else { a.el.play().catch(() => {}); a.playing = true; }
     } else {
-      if (a.playing) { window.speechSynthesis.cancel(); a.playing = false; }
-      else { a.playing = true; speakChunk(); }
+      if (a.playing) {
+        a.speechToken += 1;
+        a.playing = false;
+        if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+      } else {
+        a.playing = true;
+        if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+        speakChunk();
+      }
+    }
+    syncAudioUI();
+  }
+
+  function seekAudio(deltaSec, targetId = null) {
+    const a = state.audio;
+    const id = targetId || a.activeId || state.selectedId || "001";
+    if (a.activeId !== id) {
+      startSchedaAudio(id, a.playlistArea);
+      return;
+    }
+    if (a.engine === "html5") {
+      const dur = Number.isFinite(a.el.duration) ? a.el.duration : (a.el.currentTime + 10);
+      a.el.currentTime = Math.max(0, Math.min(dur, a.el.currentTime + deltaSec));
+      syncAudioUI();
+      return;
+    }
+    // In modalità voce browser, ogni chunk è ~8-10 secondi
+    const total = a.speechChunks.length || 1;
+    if (deltaSec < 0) {
+      if (a.speechCharOffset > 30) {
+        a.speechCharOffset = 0;
+      } else {
+        a.speechIdx = Math.max(0, a.speechIdx - 1);
+        a.speechCharOffset = 0;
+      }
+    } else {
+      a.speechIdx = Math.min(total - 1, a.speechIdx + 1);
+      a.speechCharOffset = 0;
+    }
+    if (a.playing && "speechSynthesis" in window) {
+      a.speechToken += 1;
+      window.speechSynthesis.cancel();
+      speakChunk();
     }
     syncAudioUI();
   }
@@ -326,6 +407,7 @@
     state.audio.speed = sp[(sp.indexOf(state.audio.speed) + 1) % sp.length];
     state.audio.el.playbackRate = state.audio.speed;
     if (state.audio.engine === "speech" && state.audio.playing) {
+      state.audio.speechToken += 1;
       window.speechSynthesis.cancel();
       speakChunk();
     }
@@ -351,6 +433,9 @@
 
   function syncAudioUI() {
     const a = state.audio;
+    const posText = a.engine === "html5"
+      ? `${fmtSec(a.el.currentTime)} / ${fmtSec(a.el.duration)}`
+      : `Parte ${Math.min(a.speechIdx + 1, a.speechChunks.length || 1)} / ${a.speechChunks.length || 1}`;
     if (a.activeId) {
       const sc = getEffectiveScheda(a.activeId);
       $("miniPlayBtn").innerHTML = a.playing ? SVG.pause : SVG.play;
@@ -358,8 +443,8 @@
       $("miniPlayerTitle").textContent = sc ? `Scheda ${sc.id} · ${sc.titolo}` : "";
       $("miniPlayerSub").textContent =
         a.engine === "html5"
-          ? `Audio MP3 · ${a.playlistArea ? "Playlist Area " + a.playlistArea : "Scheda singola"}`
-          : `Voce italiana · Paragrafo ${Math.min(a.speechIdx + 1, a.speechChunks.length || 1)}/${a.speechChunks.length || 1}`;
+          ? `Audio · ${posText}${a.playlistArea ? " · Area " + a.playlistArea : ""}`
+          : `${a.playing ? "In ascolto" : "In pausa"} · ${posText}`;
     }
     // Aggiorna la barra audio inline nella scheda aperta
     const inlineBtn = $("inlinePlayBtn");
@@ -367,18 +452,22 @@
     const inlineSpeed = $("inlineSpeedBtn");
     const inlinePl = $("inlinePlaylistBtn");
     if (inlineBtn && state.selectedId) {
-      const playingThis = a.playing && a.activeId === state.selectedId;
+      const isCurrent = a.activeId === state.selectedId;
+      const playingThis = a.playing && isCurrent;
       inlineBtn.innerHTML = playingThis ? SVG.pause : SVG.play;
       if (inlineStatus) {
         inlineStatus.textContent = playingThis
-          ? `In ascolto (${a.speed}x) · Continua a leggere la scheda o la mappa qui sotto`
-          : "Premi Play per ascoltare questa scheda mentre studi (semplice + ratio + caso + trappola)";
+          ? `In ascolto (${a.speed}x) · ${posText}`
+          : (isCurrent ? `In pausa · ${posText} (premi Play per riprendere)` : "Ascolta la scheda mentre studi");
       }
       if (inlineSpeed) inlineSpeed.textContent = `${a.speed}x`;
       if (inlinePl) inlinePl.classList.toggle("active", Boolean(a.playlistArea));
     }
   }
 
+  state.audio.el.addEventListener("timeupdate", () => {
+    if (state.audio.engine === "html5" && state.audio.activeId) syncAudioUI();
+  });
   state.audio.el.addEventListener("ended", () => {
     if (state.audio.playlistArea) playNextScheda();
     else { state.audio.playing = false; syncAudioUI(); }
@@ -657,6 +746,8 @@
             </div>
           </div>
           <div class="inline-audio-right">
+            <button type="button" id="inlineBackBtn" class="audio-ctl" aria-label="Indietro 10 secondi" title="Indietro 10 secondi">-10s</button>
+            <button type="button" id="inlineFwdBtn" class="audio-ctl" aria-label="Avanti 10 secondi" title="Avanti 10 secondi">+10s</button>
             <button type="button" id="inlineSpeedBtn" class="audio-ctl">${state.audio.speed}x</button>
             <button type="button" id="inlinePlaylistBtn" class="audio-ctl ${state.audio.playlistArea === sc.area_codice ? "active" : ""}" title="Ascolto continuo dell'Area">
               ${SVG.repeat} Area ${sc.area_codice === "EXTRA" ? "Prove" : sc.area_codice}
@@ -670,6 +761,8 @@
 
     $("backIndiceBtn").addEventListener("click", () => { showView("view-indice"); renderIndice(); });
     $("inlinePlayBtn").addEventListener("click", () => togglePlayForScheda(sc.id, state.audio.playlistArea));
+    $("inlineBackBtn").addEventListener("click", () => seekAudio(-10, sc.id));
+    $("inlineFwdBtn").addEventListener("click", () => seekAudio(10, sc.id));
     $("inlineSpeedBtn").addEventListener("click", cycleSpeed);
     $("inlinePlaylistBtn").addEventListener("click", () => {
       const nextArea = state.audio.playlistArea === sc.area_codice ? null : sc.area_codice;
@@ -1048,7 +1141,9 @@
     $("clearSearchBtn").addEventListener("click", () => { state.searchQuery = ""; $("searchInput").value = ""; renderIndice(); });
     $("liveAlertBtn").addEventListener("click", () => { state.novitaTab = "updates"; handleDockNav("novita"); });
 
+    $("miniBackBtn").addEventListener("click", () => seekAudio(-10));
     $("miniPlayBtn").addEventListener("click", () => togglePlayForScheda(state.audio.activeId || state.selectedId || "001", state.audio.playlistArea));
+    $("miniFwdBtn").addEventListener("click", () => seekAudio(10));
     $("miniSpeedBtn").addEventListener("click", cycleSpeed);
     $("miniNextBtn").addEventListener("click", playNextScheda);
     $("miniCloseBtn").addEventListener("click", () => stopAudio(true));

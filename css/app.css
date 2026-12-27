@@ -949,6 +949,9 @@ body.has-mini-player .main-container { padding-bottom: 170px; }
 @media (max-width: 440px) {
   .header-game-logo { height: 29px; max-width: 112px; }
   .header-prof-logo { height: 34px; }
+  .mini-player { padding: 0 8px; gap: 5px; }
+  .mini-player .audio-ctl { padding: 5px 7px; font-size: 11.5px; min-height: 34px; }
+  #miniSpeedBtn { display: none; }
 }
 
 @media print {
