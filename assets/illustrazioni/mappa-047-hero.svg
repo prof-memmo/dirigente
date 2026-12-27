@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Due docenti peer-to-peer -->
+      <circle cx="66" cy="58" r="14" fill="#fde6c4" stroke="#2c3e50" stroke-width="2"/>
+      <path d="M44 106C44 88 53 78 66 78C79 78 88 88 88 106" fill="#86efac" stroke="#14532d" stroke-width="2"/>
+      <circle cx="116" cy="58" r="14" fill="#fed7aa" stroke="#2c3e50" stroke-width="2"/>
+      <path d="M94 106C94 88 103 78 116 78C129 78 138 88 138 106" fill="#93c5fd" stroke="#1e3a5f" stroke-width="2"/>
+      <!-- Freccia peer-to-peer -->
+      <path d="M82 52C88 46 94 46 100 52" stroke="#d97706" stroke-width="2.4" stroke-linecap="round"/>
+      <!-- Badge conferma ruolo a destra -->
+      <circle cx="166" cy="84" r="24" fill="#fef08a" stroke="#854d0e" stroke-width="2.2"/>
+      <path d="M156 84L163 91L177 76" stroke="#14532d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="34" y="106" width="114" height="12" rx="5" fill="#d6b38c" stroke="#5c3d22" stroke-width="1.8"/>
+    </svg>

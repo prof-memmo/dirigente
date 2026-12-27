@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Nuvola conservazione a norma in alto -->
+      <path d="M62 72H158C170 72 178 64 178 54C178 44 170 36 160 36C156 24 144 18 130 22C122 14 106 14 98 24C84 22 72 30 70 42C56 44 48 54 52 64C54 69 58 72 62 72Z" fill="#e0f2fe" stroke="#0c4a6e" stroke-width="2"/>
+      <path d="M102 48L108 54L122 40" stroke="#15803d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- 3 icone sotto: Firma digitale, PEC, PagoPA -->
+      <rect x="28" y="88" width="48" height="40" rx="7" fill="#dcfce7" stroke="#14532d" stroke-width="2"/>
+      <path d="M38 114C44 104 54 116 66 102" stroke="#14532d" stroke-width="2.4" stroke-linecap="round"/>
+      <rect x="86" y="88" width="48" height="40" rx="7" fill="#fef08a" stroke="#854d0e" stroke-width="2"/>
+      <path d="M88 92L110 110L132 92" stroke="#854d0e" stroke-width="2" stroke-linejoin="round"/>
+      <rect x="144" y="88" width="48" height="40" rx="7" fill="#fbd7cf" stroke="#991b1b" stroke-width="2"/>
+      <circle cx="168" cy="108" r="10" fill="#ffffff" stroke="#991b1b" stroke-width="1.8"/>
+    </svg>

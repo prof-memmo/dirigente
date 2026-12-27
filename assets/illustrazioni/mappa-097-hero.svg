@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Step 1 Interno (verde) -> Step 2 Esterno (azzurro) -->
+      <rect x="26" y="42" width="68" height="76" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2.2"/>
+      <circle cx="60" cy="68" r="12" fill="#fde6c4" stroke="#2c3e50" stroke-width="1.8"/>
+      <path d="M42 104C42 92 49 86 60 86C71 86 78 92 78 104" fill="#86efac" stroke="#14532d" stroke-width="1.8"/>
+      <path d="M98 80H122" stroke="#d97706" stroke-width="3" stroke-linecap="round"/>
+      <polygon points="126,80 116,74 116,86" fill="#d97706"/>
+      <rect x="128" y="42" width="66" height="76" rx="10" fill="#e0f2fe" stroke="#0c4a6e" stroke-width="2.2"/>
+      <circle cx="161" cy="68" r="12" fill="#fed7aa" stroke="#2c3e50" stroke-width="1.8"/>
+      <path d="M143 104C143 92 150 86 161 86C172 86 179 92 179 104" fill="#93c5fd" stroke="#1e3a5f" stroke-width="1.8"/>
+    </svg>

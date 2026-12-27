@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Flusso 4 tappe spesa -->
+      <rect x="24" y="42" width="38" height="34" rx="7" fill="#bae6fd" stroke="#0c4a6e" stroke-width="2"/>
+      <rect x="70" y="42" width="38" height="34" rx="7" fill="#bbf7d0" stroke="#14532d" stroke-width="2"/>
+      <rect x="116" y="42" width="38" height="34" rx="7" fill="#fde68a" stroke="#854d0e" stroke-width="2"/>
+      <rect x="162" y="42" width="34" height="34" rx="7" fill="#fed7aa" stroke="#7c2d12" stroke-width="2"/>
+      <path d="M62 59H70M108 59H116M154 59H162" stroke="#2c3e50" stroke-width="2.4"/>
+      <!-- Mandato con doppia firma DS + DSGA in basso -->
+      <rect x="44" y="90" width="132" height="38" rx="8" fill="#ffffff" stroke="#1e3a5f" stroke-width="2"/>
+      <path d="M58 112C68 102 78 116 90 104" stroke="#0c4a6e" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M126 112C136 102 146 116 158 104" stroke="#14532d" stroke-width="2.4" stroke-linecap="round"/>
+    </svg>

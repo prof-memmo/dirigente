@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Cerchio Twin Transition diviso in Verde (sx) e Digitale (dx) -->
+      <path d="M110 26A50 50 0 0 0 110 126Z" fill="#dcfce7" stroke="#15803d" stroke-width="2.2"/>
+      <path d="M110 26A50 50 0 0 1 110 126Z" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.2"/>
+      <!-- Foglia a sinistra -->
+      <path d="M74 92C74 68 88 54 102 52C100 72 90 86 74 92Z" fill="#86efac" stroke="#14532d" stroke-width="2"/>
+      <!-- Nodi digitali a destra -->
+      <circle cx="128" cy="58" r="6" fill="#fde047" stroke="#854d0e" stroke-width="1.8"/>
+      <circle cx="144" cy="76" r="6" fill="#7dd3fc" stroke="#0c4a6e" stroke-width="1.8"/>
+      <circle cx="128" cy="94" r="6" fill="#fca5a5" stroke="#991b1b" stroke-width="1.8"/>
+      <path d="M128 64L140 72M140 80L128 88" stroke="#1d4ed8" stroke-width="2"/>
+    </svg>

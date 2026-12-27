@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Connessioni di rete -->
+      <line x1="110" y1="68" x2="48" y2="46" stroke="#d97706" stroke-width="2.2" stroke-dasharray="4 4"/>
+      <line x1="110" y1="68" x2="172" y2="46" stroke="#d97706" stroke-width="2.2" stroke-dasharray="4 4"/>
+      <line x1="110" y1="68" x2="52" y2="114" stroke="#d97706" stroke-width="2.2" stroke-dasharray="4 4"/>
+      <line x1="110" y1="68" x2="168" y2="114" stroke="#d97706" stroke-width="2.2" stroke-dasharray="4 4"/>
+      <!-- Scuola centrale -->
+      <circle cx="110" cy="70" r="30" fill="#ffffff" stroke="#2c3e50" stroke-width="2"/>
+      <rect x="94" y="64" width="32" height="22" rx="2" fill="#fde6c4" stroke="#2c3e50" stroke-width="1.8"/>
+      <polygon points="90,65 110,49 130,65" fill="#e89268" stroke="#2c3e50" stroke-width="1.8"/>
+      <rect x="105" y="74" width="10" height="12" fill="#a46941" stroke="#2c3e50" stroke-width="1.5"/>
+      <!-- 4 nodi territoriali -->
+      <circle cx="48" cy="46" r="18" fill="#bbf7d0" stroke="#14532d" stroke-width="2"/>
+      <rect x="40" y="42" width="16" height="12" fill="#ffffff" stroke="#14532d" stroke-width="1.5"/>
+      <polygon points="38,43 48,34 58,43" fill="#86efac" stroke="#14532d" stroke-width="1.5"/>
+      <circle cx="172" cy="46" r="18" fill="#bae6fd" stroke="#0c4a6e" stroke-width="2"/>
+      <rect x="163" y="38" width="18" height="16" rx="2" fill="#ffffff" stroke="#0c4a6e" stroke-width="1.5"/>
+      <path d="M167 43H177M167 48H177" stroke="#0c4a6e" stroke-width="1.6"/>
+      <circle cx="52" cy="114" r="18" fill="#fde68a" stroke="#713f12" stroke-width="2"/>
+      <circle cx="52" cy="110" r="5" fill="#ffffff" stroke="#713f12" stroke-width="1.5"/>
+      <path d="M43 123C43 118 47 116 52 116C57 116 61 118 61 123" stroke="#713f12" stroke-width="1.8"/>
+      <circle cx="168" cy="114" r="18" fill="#fed7aa" stroke="#7c2d12" stroke-width="2"/>
+      <path d="M160 116H176M168 106V122" stroke="#7c2d12" stroke-width="2" stroke-linecap="round"/>
+    </svg>

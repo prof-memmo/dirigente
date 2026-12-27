@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <circle cx="52" cy="54" r="14" fill="#fde6c4" stroke="#2c3e50" stroke-width="2"/>
+      <path d="M32 98C32 82 40 74 52 74C64 74 72 82 72 98" fill="#bae6fd" stroke="#0c4a6e" stroke-width="2"/>
+      <circle cx="168" cy="54" r="14" fill="#fed7aa" stroke="#2c3e50" stroke-width="2"/>
+      <path d="M148 98C148 82 156 74 168 74C180 74 188 82 188 98" fill="#bbf7d0" stroke="#14532d" stroke-width="2"/>
+      <!-- Alunno al centro tutelato -->
+      <circle cx="110" cy="76" r="12" fill="#fde6c4" stroke="#2c3e50" stroke-width="2"/>
+      <path d="M94 114C94 101 101 94 110 94C119 94 126 101 126 114" fill="#fde047" stroke="#854d0e" stroke-width="2"/>
+      <!-- Arco doppia firma condivisa -->
+      <path d="M68 46C88 26 132 26 152 46" stroke="#0f634d" stroke-width="2.8" stroke-dasharray="4 3" fill="none"/>
+      <rect x="78" y="118" width="64" height="16" rx="6" fill="#d9efd1" stroke="#14532d" stroke-width="1.6"/>
+    </svg>

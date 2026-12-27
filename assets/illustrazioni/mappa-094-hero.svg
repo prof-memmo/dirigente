@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Contratto appalto al centro -->
+      <rect x="34" y="28" width="84" height="102" rx="8" fill="#ffffff" stroke="#1e3a5f" stroke-width="2.2"/>
+      <rect x="44" y="38" width="64" height="14" rx="4" fill="#d7effc"/>
+      <path d="M46 66H106M46 78H106M46 90H94" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="96" cy="110" r="10" fill="#fde047" stroke="#854d0e" stroke-width="1.8"/>
+      <!-- Frecce di rotazione operatori a destra -->
+      <path d="M162 46A28 28 0 0 1 186 84" stroke="#16a34a" stroke-width="4" stroke-linecap="round"/>
+      <path d="M180 96A28 28 0 0 1 138 96" stroke="#0284c7" stroke-width="4" stroke-linecap="round"/>
+      <path d="M134 84A28 28 0 0 1 154 46" stroke="#eab308" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="160" cy="76" r="12" fill="#dcfce7" stroke="#14532d" stroke-width="1.8"/>
+    </svg>

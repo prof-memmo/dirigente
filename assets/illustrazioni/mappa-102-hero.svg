@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- 3 schede verticali: FR, DE, ES -->
+      <rect x="22" y="34" width="52" height="92" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+      <rect x="22" y="34" width="52" height="16" rx="7" fill="#bae6fd" stroke="#1d4ed8" stroke-width="2"/>
+      <path d="M48 64L38 112M48 64L58 112M42 94H54" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="round"/>
+      <rect x="84" y="26" width="52" height="100" rx="8" fill="#ffffff" stroke="#854d0e" stroke-width="2"/>
+      <rect x="84" y="26" width="52" height="16" rx="7" fill="#fde047" stroke="#854d0e" stroke-width="2"/>
+      <circle cx="110" cy="76" r="14" fill="#bbf7d0" stroke="#14532d" stroke-width="1.8"/>
+      <path d="M110 62V90M96 76H124" stroke="#14532d" stroke-width="1.8"/>
+      <rect x="146" y="34" width="52" height="92" rx="8" fill="#ffffff" stroke="#991b1b" stroke-width="2"/>
+      <rect x="146" y="34" width="52" height="16" rx="7" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+      <circle cx="172" cy="84" r="14" fill="#fde68a" stroke="#854d0e" stroke-width="1.8"/>
+    </svg>

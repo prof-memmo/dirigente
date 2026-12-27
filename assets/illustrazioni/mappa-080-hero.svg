@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Due aule/pilastri di giustizia collegati -->
+      <rect x="26" y="44" width="68" height="76" rx="8" fill="#e0f2fe" stroke="#0c4a6e" stroke-width="2.2"/>
+      <polygon points="22,46 60,22 98,46" fill="#7dd3fc" stroke="#0c4a6e" stroke-width="2"/>
+      <path d="M44 64V104M60 64V104M76 64V104" stroke="#0c4a6e" stroke-width="3" stroke-linecap="round"/>
+      <rect x="126" y="44" width="68" height="76" rx="8" fill="#dcfce7" stroke="#14532d" stroke-width="2.2"/>
+      <polygon points="122,46 160,22 198,46" fill="#86efac" stroke="#14532d" stroke-width="2"/>
+      <path d="M144 64V104M160 64V104M176 64V104" stroke="#14532d" stroke-width="3" stroke-linecap="round"/>
+      <!-- Bilancia centrale -->
+      <circle cx="110" cy="84" r="18" fill="#fef08a" stroke="#854d0e" stroke-width="2"/>
+      <path d="M100 84H120M110 74V94" stroke="#854d0e" stroke-width="2.2" stroke-linecap="round"/>
+    </svg>

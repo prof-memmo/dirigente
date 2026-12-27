@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Grande cerchio inclusivo One-track con stelle UE -->
+      <circle cx="110" cy="76" r="48" fill="#dcfce7" stroke="#15803d" stroke-width="2.4"/>
+      <circle cx="88" cy="64" r="11" fill="#fde6c4" stroke="#2c3e50" stroke-width="1.8"/>
+      <circle cx="132" cy="64" r="11" fill="#fed7aa" stroke="#2c3e50" stroke-width="1.8"/>
+      <circle cx="110" cy="54" r="11" fill="#fde6c4" stroke="#2c3e50" stroke-width="1.8"/>
+      <path d="M72 104C76 86 90 80 110 80C130 80 144 86 148 104" fill="#bae6fd" stroke="#0c4a6e" stroke-width="2"/>
+      <!-- Cuore / stella ONU art. 24 -->
+      <path d="M110 108L101 99C97 95 98 89 103 89C106 89 108 91 110 93C112 91 114 89 117 89C122 89 123 95 119 99L110 108Z" fill="#f87171" stroke="#991b1b" stroke-width="1.5"/>
+    </svg>

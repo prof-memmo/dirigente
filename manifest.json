@@ -1,0 +1,26 @@
+{
+  "name": "La Mappa del Dirigente Scolastico 2027",
+  "short_name": "Dirigente 2027",
+  "description": "Manuale Vivente + 114 Mappe + 100 Domande Scomode + Audio Podcast per il Concorso Dirigente Scolastico (DM 194/2022) · Prof. Memmo",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fdfbf5",
+  "theme_color": "#0d5e49",
+  "lang": "it-IT",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

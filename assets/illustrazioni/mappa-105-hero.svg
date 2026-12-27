@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Due porte di reclutamento: Open (sx) vs Concorso (dx) -->
+      <rect x="30" y="36" width="66" height="88" rx="10" fill="#dcfce7" stroke="#14532d" stroke-width="2.2"/>
+      <path d="M48 124V82C48 72 54 66 63 66C72 66 78 72 78 82V124" fill="#ffffff" stroke="#14532d" stroke-width="2"/>
+      <circle cx="71" cy="96" r="2.5" fill="#14532d"/>
+      <rect x="124" y="36" width="66" height="88" rx="10" fill="#e0f2fe" stroke="#0c4a6e" stroke-width="2.2"/>
+      <rect x="138" y="54" width="38" height="50" rx="5" fill="#ffffff" stroke="#0c4a6e" stroke-width="1.8"/>
+      <path d="M146 68H168M146 78H168M146 88H160" stroke="#0c4a6e" stroke-width="2" stroke-linecap="round"/>
+      <!-- Bilancia comparativa al centro -->
+      <circle cx="110" cy="78" r="15" fill="#fde047" stroke="#854d0e" stroke-width="2"/>
+      <path d="M102 78H118" stroke="#854d0e" stroke-width="2.4" stroke-linecap="round"/>
+    </svg>

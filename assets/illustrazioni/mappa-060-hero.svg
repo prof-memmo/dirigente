@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Triangolazione Castoldi -->
+      <polygon points="110,28 46,118 174,118" fill="#ffffff" fill-opacity="0.85" stroke="#2c3e50" stroke-width="2.2" stroke-linejoin="round"/>
+      <circle cx="110" cy="28" r="16" fill="#fde68a" stroke="#854d0e" stroke-width="2"/>
+      <circle cx="46" cy="118" r="16" fill="#bbf7d0" stroke="#14532d" stroke-width="2"/>
+      <circle cx="174" cy="118" r="16" fill="#bae6fd" stroke="#0c4a6e" stroke-width="2"/>
+      <!-- Badge competenza al centro -->
+      <circle cx="110" cy="88" r="20" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+      <path d="M101 88L107 94L120 80" stroke="#15803d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>

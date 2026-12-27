@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Libro Codice Penale -->
+      <rect x="34" y="34" width="84" height="96" rx="8" fill="#fbd7cf" stroke="#991b1b" stroke-width="2.2"/>
+      <rect x="44" y="44" width="64" height="76" rx="4" fill="#ffffff" stroke="#991b1b" stroke-width="1.5"/>
+      <text x="76" y="70" text-anchor="middle" font-size="11" font-weight="900" fill="#7f1d1d">314-bis</text>
+      <path d="M54 84H98M54 96H92M54 106H84" stroke="#991b1b" stroke-width="2" stroke-linecap="round"/>
+      <!-- Martelletto giudice a destra -->
+      <rect x="136" y="42" width="44" height="22" rx="5" transform="rotate(-25 158 53)" fill="#d6b38c" stroke="#5c3d22" stroke-width="2"/>
+      <path d="M164 62L184 102" stroke="#5c3d22" stroke-width="6" stroke-linecap="round"/>
+      <rect x="126" y="106" width="62" height="14" rx="5" fill="#fde68a" stroke="#854d0e" stroke-width="2"/>
+    </svg>

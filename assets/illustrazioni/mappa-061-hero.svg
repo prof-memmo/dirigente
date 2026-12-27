@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <rect x="28" y="28" width="164" height="98" rx="10" fill="#ffffff" stroke="#1e3a5f" stroke-width="2.2"/>
+      <!-- Curva gaussiana + freccia valore aggiunto -->
+      <path d="M44 108C64 108 76 48 104 48C132 48 144 108 176 108" fill="#d7effc" stroke="#0284c7" stroke-width="2.6"/>
+      <line x1="40" y1="108" x2="180" y2="108" stroke="#334155" stroke-width="2"/>
+      <line x1="104" y1="42" x2="104" y2="108" stroke="#d97706" stroke-width="2" stroke-dasharray="4 3"/>
+      <!-- Freccia verde Effetto Scuola in salita -->
+      <path d="M120 84L162 46" stroke="#15803d" stroke-width="3.6" stroke-linecap="round"/>
+      <polygon points="166,42 152,44 162,55" fill="#15803d"/>
+    </svg>

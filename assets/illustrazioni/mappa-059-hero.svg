@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Tocco accademico al centro in alto -->
+      <polygon points="62,48 110,26 158,48 110,70" fill="#0d5e49" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M84 58V80C84 88 96 92 110 92C124 92 136 88 136 80V58" fill="#dcfce7" stroke="#14532d" stroke-width="2"/>
+      <path d="M152 51V78" stroke="#eab308" stroke-width="2.6" stroke-linecap="round"/>
+      <circle cx="152" cy="80" r="5" fill="#fde047" stroke="#854d0e" stroke-width="1.6"/>
+      <!-- 4 riquadri pastello (4 discipline del colloquio) -->
+      <rect x="28" y="102" width="36" height="28" rx="6" fill="#bae6fd" stroke="#0c4a6e" stroke-width="2"/>
+      <rect x="70" y="102" width="36" height="28" rx="6" fill="#bbf7d0" stroke="#14532d" stroke-width="2"/>
+      <rect x="114" y="102" width="36" height="28" rx="6" fill="#fde68a" stroke="#854d0e" stroke-width="2"/>
+      <rect x="156" y="102" width="36" height="28" rx="6" fill="#fbd7cf" stroke="#991b1b" stroke-width="2"/>
+    </svg>

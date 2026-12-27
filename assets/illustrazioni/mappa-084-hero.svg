@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Colonnato Corte dei Conti -->
+      <polygon points="36,54 110,24 184,54" fill="#fde68a" stroke="#854d0e" stroke-width="2.2" stroke-linejoin="round"/>
+      <rect x="44" y="54" width="132" height="10" fill="#fef3c7" stroke="#854d0e" stroke-width="1.8"/>
+      <rect x="54" y="64" width="16" height="48" fill="#ffffff" stroke="#2c3e50" stroke-width="2"/>
+      <rect x="102" y="64" width="16" height="48" fill="#ffffff" stroke="#2c3e50" stroke-width="2"/>
+      <rect x="150" y="64" width="16" height="48" fill="#ffffff" stroke="#2c3e50" stroke-width="2"/>
+      <rect x="36" y="112" width="148" height="14" rx="3" fill="#cbd5e1" stroke="#2c3e50" stroke-width="2"/>
+      <!-- Scudo erariale al centro -->
+      <circle cx="110" cy="88" r="16" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+      <path d="M103 88L108 93L118 82" stroke="#15803d" stroke-width="2.4" stroke-linecap="round"/>
+    </svg>

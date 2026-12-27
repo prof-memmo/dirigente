@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <rect x="26" y="38" width="54" height="68" rx="6" fill="#e0f2fe" stroke="#0c4a6e" stroke-width="2"/>
+      <rect x="38" y="28" width="54" height="68" rx="6" fill="#dcfce7" stroke="#14532d" stroke-width="2"/>
+      <rect x="50" y="20" width="54" height="68" rx="6" fill="#ffffff" stroke="#2c3e50" stroke-width="2"/>
+      <path d="M60 36H94M60 48H94M60 60H84" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+      <!-- Computer CBT INVALSI a destra -->
+      <rect x="118" y="36" width="76" height="54" rx="7" fill="#ffffff" stroke="#1e3a5f" stroke-width="2"/>
+      <rect x="126" y="44" width="60" height="36" rx="3" fill="#fef3c7" stroke="#854d0e" stroke-width="1.5"/>
+      <path d="M138 68L148 56L158 62L174 50" stroke="#15803d" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M110 92H202L194 102H118L110 92Z" fill="#cbd5e1" stroke="#1e3a5f" stroke-width="1.8"/>
+      <!-- Pergamena diploma in basso -->
+      <rect x="64" y="108" width="92" height="22" rx="11" fill="#fde68a" stroke="#854d0e" stroke-width="2"/>
+      <rect x="104" y="104" width="12" height="30" rx="3" fill="#e06d5a" stroke="#7f1d1d" stroke-width="1.6"/>
+    </svg>

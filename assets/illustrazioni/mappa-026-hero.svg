@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Lavagna dati al centro -->
+      <rect x="52" y="22" width="116" height="72" rx="8" fill="#ffffff" stroke="#2c3e50" stroke-width="2.2"/>
+      <circle cx="84" cy="58" r="20" fill="#bae6fd" stroke="#0c4a6e" stroke-width="1.8"/>
+      <path d="M84 58L84 38A20 20 0 0 1 102 66Z" fill="#86efac" stroke="#14532d" stroke-width="1.6"/>
+      <rect x="116" y="42" width="10" height="36" rx="2" fill="#fde047" stroke="#854d0e" stroke-width="1.5"/>
+      <rect x="132" y="52" width="10" height="26" rx="2" fill="#fca5a5" stroke="#991b1b" stroke-width="1.5"/>
+      <rect x="148" y="34" width="10" height="44" rx="2" fill="#7dd3fc" stroke="#0c4a6e" stroke-width="1.5"/>
+      <!-- 3 membri NIV -->
+      <circle cx="62" cy="112" r="11" fill="#fde6c4" stroke="#2c3e50" stroke-width="1.8"/>
+      <path d="M46 138C46 128 53 123 62 123C71 123 78 128 78 138" fill="#86efac" stroke="#14532d" stroke-width="1.8"/>
+      <circle cx="110" cy="110" r="12" fill="#fed7aa" stroke="#2c3e50" stroke-width="1.8"/>
+      <path d="M92 138C92 127 100 122 110 122C120 122 128 127 128 138" fill="#93c5fd" stroke="#1e3a5f" stroke-width="1.8"/>
+      <circle cx="158" cy="112" r="11" fill="#fde6c4" stroke="#2c3e50" stroke-width="1.8"/>
+      <path d="M142 138C142 128 149 123 158 123C167 123 174 128 174 138" fill="#fde68a" stroke="#854d0e" stroke-width="1.8"/>
+    </svg>

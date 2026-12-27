@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Scudo protezione -->
+      <path d="M110 22L158 38V74C158 104 137 124 110 136C83 124 62 104 62 74V38L110 22Z" fill="#dcfce7" stroke="#15803d" stroke-width="2.4" stroke-linejoin="round"/>
+      <!-- Pianta/foglie interne -->
+      <path d="M110 112V62" stroke="#15803d" stroke-width="3" stroke-linecap="round"/>
+      <path d="M110 86C94 84 86 72 90 60C102 62 108 72 110 86Z" fill="#86efac" stroke="#14532d" stroke-width="1.8"/>
+      <path d="M110 78C126 76 134 64 130 52C118 54 112 64 110 78Z" fill="#86efac" stroke="#14532d" stroke-width="1.8"/>
+      <circle cx="110" cy="48" r="9" fill="#fde047" stroke="#854d0e" stroke-width="1.8"/>
+      <!-- Elementi benessere ai lati -->
+      <circle cx="38" cy="84" r="14" fill="#bae6fd" stroke="#0c4a6e" stroke-width="1.8"/>
+      <path d="M32 85C34 89 42 89 44 85" stroke="#0c4a6e" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="34" cy="80" r="1.5" fill="#0c4a6e"/><circle cx="42" cy="80" r="1.5" fill="#0c4a6e"/>
+      <circle cx="182" cy="84" r="14" fill="#fed7aa" stroke="#7c2d12" stroke-width="1.8"/>
+      <path d="M182 91L176 85C173 82 174 78 178 78C180 78 181 79 182 81C183 79 184 78 186 78C190 78 191 82 188 85L182 91Z" fill="#f87171" stroke="#991b1b" stroke-width="1.5"/>
+    </svg>

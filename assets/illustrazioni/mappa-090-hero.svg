@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <rect x="30" y="26" width="96" height="106" rx="8" fill="#ffffff" stroke="#14532d" stroke-width="2.2"/>
+      <rect x="40" y="36" width="76" height="14" rx="4" fill="#d9efd1"/>
+      <rect x="42" y="60" width="32" height="14" rx="3" fill="#bae6fd"/>
+      <rect x="80" y="60" width="34" height="14" rx="3" fill="#bbf7d0"/>
+      <rect x="42" y="80" width="32" height="14" rx="3" fill="#fde68a"/>
+      <rect x="80" y="80" width="34" height="14" rx="3" fill="#fed7aa"/>
+      <rect x="42" y="100" width="72" height="14" rx="3" fill="#e2e8f0"/>
+      <!-- Calendario 31 dic a destra -->
+      <rect x="138" y="46" width="56" height="66" rx="8" fill="#ffffff" stroke="#854d0e" stroke-width="2.2"/>
+      <rect x="138" y="46" width="56" height="18" rx="7" fill="#fde047" stroke="#854d0e" stroke-width="2"/>
+      <path d="M154 84L164 94L180 76" stroke="#15803d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <rect x="28" y="34" width="66" height="92" rx="10" fill="#ffffff" stroke="#0c4a6e" stroke-width="2.2"/>
+      <circle cx="61" cy="56" r="10" fill="#86efac" stroke="#14532d" stroke-width="1.8"/>
+      <circle cx="61" cy="80" r="10" fill="#fde047" stroke="#854d0e" stroke-width="1.8"/>
+      <circle cx="61" cy="104" r="10" fill="#fca5a5" stroke="#991b1b" stroke-width="1.8"/>
+      <!-- Tavolo Conferenza di servizi a destra -->
+      <ellipse cx="152" cy="82" rx="42" ry="26" fill="#e0f2fe" stroke="#0c4a6e" stroke-width="2.2"/>
+      <circle cx="152" cy="44" r="11" fill="#fde68a" stroke="#854d0e" stroke-width="1.8"/>
+      <circle cx="118" cy="116" r="11" fill="#bbf7d0" stroke="#14532d" stroke-width="1.8"/>
+      <circle cx="186" cy="116" r="11" fill="#fed7aa" stroke="#7c2d12" stroke-width="1.8"/>
+      <path d="M96 80H108" stroke="#d97706" stroke-width="2.8" stroke-linecap="round"/>
+    </svg>

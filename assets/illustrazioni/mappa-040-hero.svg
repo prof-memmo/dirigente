@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Scuola a sinistra -->
+      <rect x="24" y="64" width="56" height="54" rx="4" fill="#fde6c4" stroke="#2c3e50" stroke-width="2"/>
+      <polygon points="18,66 52,38 86,66" fill="#e89268" stroke="#2c3e50" stroke-width="2"/>
+      <rect x="44" y="92" width="16" height="26" fill="#a46941" stroke="#2c3e50" stroke-width="1.6"/>
+      <!-- Casa/Ospedale a destra -->
+      <rect x="136" y="60" width="60" height="58" rx="6" fill="#ffffff" stroke="#0c4a6e" stroke-width="2"/>
+      <rect x="158" y="72" width="16" height="6" rx="2" fill="#f87171"/>
+      <rect x="163" y="67" width="6" height="16" rx="2" fill="#f87171"/>
+      <rect x="148" y="94" width="36" height="16" rx="3" fill="#bae6fd" stroke="#0c4a6e" stroke-width="1.5"/>
+      <!-- Ponte digitale / cuore -->
+      <path d="M84 74C100 54 120 54 134 74" stroke="#0284c7" stroke-width="3" stroke-dasharray="4 3" stroke-linecap="round"/>
+      <circle cx="109" cy="58" r="13" fill="#fef08a" stroke="#854d0e" stroke-width="1.8"/>
+      <path d="M103 58H115M109 52V64" stroke="#854d0e" stroke-width="2" stroke-linecap="round"/>
+    </svg>

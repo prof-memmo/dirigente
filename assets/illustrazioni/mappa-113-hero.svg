@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Cloud PA in alto -->
+      <path d="M68 58C56 58 48 50 48 40C48 31 55 24 64 24C69 16 79 12 90 14C100 12 112 18 115 28C124 29 130 36 130 44C130 52 123 58 114 58H68Z" fill="#e0f2fe" stroke="#0c4a6e" stroke-width="2.2"/>
+      <!-- Laptop ecosistema MIM -->
+      <rect x="44" y="68" width="96" height="54" rx="8" fill="#ffffff" stroke="#1e3a5f" stroke-width="2.2"/>
+      <rect x="54" y="78" width="34" height="14" rx="3" fill="#bbf7d0"/>
+      <rect x="94" y="78" width="36" height="14" rx="3" fill="#fde68a"/>
+      <rect x="54" y="98" width="76" height="14" rx="3" fill="#dbeafe"/>
+      <path d="M32 122H152L144 132H40L32 122Z" fill="#cbd5e1" stroke="#1e3a5f" stroke-width="2"/>
+      <!-- Lucchetto Cybersecurity a destra -->
+      <path d="M164 78V66C164 58 170 52 178 52C186 52 192 58 192 66V78" stroke="#15803d" stroke-width="3" fill="none"/>
+      <rect x="156" y="78" width="44" height="40" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2.2"/>
+      <circle cx="178" cy="96" r="5" fill="#15803d"/>
+      <path d="M178 101V108" stroke="#15803d" stroke-width="2.6" stroke-linecap="round"/>
+    </svg>

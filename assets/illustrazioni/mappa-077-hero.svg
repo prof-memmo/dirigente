@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <path d="M110 20L164 38V78C164 108 140 128 110 140C80 128 56 108 56 78V38L110 20Z" fill="#e0f2fe" stroke="#0c4a6e" stroke-width="2.4" stroke-linejoin="round"/>
+      <!-- Lucchetto centrale -->
+      <path d="M94 74V62C94 52 101 46 110 46C119 46 126 52 126 62V74" stroke="#854d0e" stroke-width="3.2" stroke-linecap="round"/>
+      <rect x="84" y="72" width="52" height="40" rx="8" fill="#fde047" stroke="#854d0e" stroke-width="2.2"/>
+      <circle cx="110" cy="89" r="5" fill="#713f12"/>
+      <path d="M110 94V102" stroke="#713f12" stroke-width="3" stroke-linecap="round"/>
+    </svg>

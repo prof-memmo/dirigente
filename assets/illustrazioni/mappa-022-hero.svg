@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Documento Atto di indirizzo -->
+      <rect x="44" y="28" width="84" height="106" rx="8" fill="#ffffff" stroke="#2c3e50" stroke-width="2.2"/>
+      <rect x="54" y="38" width="64" height="12" rx="4" fill="#d9efd1"/>
+      <path d="M56 62H114M56 74H114M56 86H104M56 98H96" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M56 116C64 110 72 120 82 113" stroke="#0f634d" stroke-width="2.4" stroke-linecap="round"/>
+      <!-- Bussola dorata -->
+      <circle cx="152" cy="84" r="32" fill="#fef3c7" stroke="#854d0e" stroke-width="2.4"/>
+      <circle cx="152" cy="84" r="24" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+      <polygon points="152,63 158,84 152,105 146,84" fill="#e06d5a" stroke="#7f1d1d" stroke-width="1.5"/>
+      <polygon points="152,84 158,84 152,105 146,84" fill="#bae6fd" stroke="#0c4a6e" stroke-width="1.5"/>
+      <circle cx="152" cy="84" r="3.5" fill="#2c3e50"/>
+    </svg>

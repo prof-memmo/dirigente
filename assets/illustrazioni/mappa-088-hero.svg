@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Scudo protezione minore -->
+      <path d="M84 22L134 38V76C134 106 112 126 84 138C56 126 34 106 34 76V38L84 22Z" fill="#dcfce7" stroke="#15803d" stroke-width="2.4" stroke-linejoin="round"/>
+      <circle cx="84" cy="60" r="13" fill="#fde6c4" stroke="#2c3e50" stroke-width="2"/>
+      <path d="M62 98C62 84 71 76 84 76C97 76 106 84 106 98" fill="#93c5fd" stroke="#1e3a5f" stroke-width="2"/>
+      <!-- Busta segnalazione immediata Procura -->
+      <rect x="126" y="66" width="68" height="48" rx="7" fill="#ffffff" stroke="#991b1b" stroke-width="2.2"/>
+      <path d="M128 70L160 94L192 70" stroke="#991b1b" stroke-width="2" fill="none"/>
+      <circle cx="182" cy="66" r="11" fill="#fca5a5" stroke="#991b1b" stroke-width="1.8"/>
+      <path d="M182 61V67M182 70V71" stroke="#7f1d1d" stroke-width="2.2" stroke-linecap="round"/>
+    </svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Piano Docenti a sinistra -->
+      <rect x="24" y="34" width="76" height="92" rx="8" fill="#ffffff" stroke="#0c4a6e" stroke-width="2"/>
+      <rect x="24" y="34" width="76" height="20" rx="7" fill="#bae6fd" stroke="#0c4a6e" stroke-width="2"/>
+      <rect x="34" y="64" width="16" height="14" rx="3" fill="#fde047"/>
+      <rect x="56" y="64" width="16" height="14" rx="3" fill="#bbf7d0"/>
+      <rect x="78" y="64" width="12" height="14" rx="3" fill="#e2e8f0"/>
+      <rect x="34" y="86" width="56" height="8" rx="3" fill="#e2e8f0"/>
+      <rect x="34" y="102" width="42" height="8" rx="3" fill="#e2e8f0"/>
+      <!-- Piano ATA a destra -->
+      <rect x="120" y="34" width="76" height="92" rx="8" fill="#ffffff" stroke="#14532d" stroke-width="2"/>
+      <rect x="120" y="34" width="76" height="20" rx="7" fill="#bbf7d0" stroke="#14532d" stroke-width="2"/>
+      <path d="M132 68H184M132 82H184M132 96H172M132 110H166" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/>
+      <!-- Orologio centrale sincronizzato -->
+      <circle cx="110" cy="82" r="20" fill="#fef08a" stroke="#854d0e" stroke-width="2.2"/>
+      <path d="M110 70V82L118 87" stroke="#854d0e" stroke-width="2.4" stroke-linecap="round"/>
+    </svg>

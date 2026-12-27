@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Monitor PAD / MePA -->
+      <rect x="26" y="30" width="96" height="68" rx="8" fill="#ffffff" stroke="#0c4a6e" stroke-width="2.2"/>
+      <rect x="34" y="38" width="80" height="44" rx="4" fill="#e0f2fe"/>
+      <path d="M54 62L66 72L92 48" stroke="#15803d" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M56 98L50 112H98L92 98" fill="#cbd5e1" stroke="#0c4a6e" stroke-width="2"/>
+      <!-- 2 Revisori dei conti (MEF + MIM) a destra -->
+      <circle cx="152" cy="54" r="12" fill="#fde6c4" stroke="#2c3e50" stroke-width="2"/>
+      <path d="M134 94C134 80 141 74 152 74C163 74 170 80 170 94" fill="#93c5fd" stroke="#1e3a5f" stroke-width="2"/>
+      <circle cx="182" cy="60" r="11" fill="#fed7aa" stroke="#2c3e50" stroke-width="2"/>
+      <path d="M166 96C166 84 173 78 182 78C191 78 198 84 198 96" fill="#86efac" stroke="#14532d" stroke-width="2"/>
+      <rect x="134" y="102" width="62" height="22" rx="6" fill="#fef08a" stroke="#854d0e" stroke-width="1.8"/>
+    </svg>

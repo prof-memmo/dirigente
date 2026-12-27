@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Codice penale aperto a sinistra -->
+      <rect x="28" y="36" width="84" height="90" rx="8" fill="#ffffff" stroke="#991b1b" stroke-width="2.2"/>
+      <rect x="38" y="46" width="64" height="14" rx="4" fill="#fbd7cf"/>
+      <path d="M40 74H98M40 86H98M40 98H86" stroke="#7f1d1d" stroke-width="2.2" stroke-linecap="round"/>
+      <!-- Martelletto giudice in alto a destra -->
+      <rect x="132" y="34" width="44" height="20" rx="5" transform="rotate(-30 154 44)" fill="#d6b38c" stroke="#5c3d22" stroke-width="2"/>
+      <path d="M158 54L184 80" stroke="#5c3d22" stroke-width="5" stroke-linecap="round"/>
+      <!-- Scudo tutela minori in basso a destra -->
+      <path d="M156 86L184 96V112C184 126 172 134 156 140C140 134 128 126 128 112V96L156 86Z" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+      <circle cx="156" cy="108" r="5" fill="#fde6c4" stroke="#14532d" stroke-width="1.5"/>
+      <path d="M146 125C146 118 150 115 156 115C162 115 166 118 166 125" stroke="#14532d" stroke-width="1.8"/>
+    </svg>

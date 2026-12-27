@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Ciclo PDCA pastello -->
+      <path d="M110 24A52 52 0 0 1 160 66" stroke="#16a34a" stroke-width="7" stroke-linecap="round"/>
+      <path d="M160 86A52 52 0 0 1 118 128" stroke="#0284c7" stroke-width="7" stroke-linecap="round"/>
+      <path d="M100 128A52 52 0 0 1 60 86" stroke="#eab308" stroke-width="7" stroke-linecap="round"/>
+      <path d="M60 66A52 52 0 0 1 100 24" stroke="#e89268" stroke-width="7" stroke-linecap="round"/>
+      <!-- Lampadina al centro -->
+      <circle cx="110" cy="76" r="26" fill="#ffffff" stroke="#2c3e50" stroke-width="2"/>
+      <path d="M102 88H118M104 94H116M110 56C102 56 96 62 96 70C96 75 99 79 103 82V86H117V82C121 79 124 75 124 70C124 62 118 56 110 56Z" fill="#fde047" stroke="#854d0e" stroke-width="2" stroke-linejoin="round"/>
+      <!-- Mini icone angoli -->
+      <circle cx="176" cy="40" r="12" fill="#bbf7d0" stroke="#14532d" stroke-width="1.8"/>
+      <path d="M171 40L175 44L182 36" stroke="#14532d" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="44" cy="112" r="12" fill="#bae6fd" stroke="#0c4a6e" stroke-width="1.8"/>
+      <path d="M39 116L44 108L49 116" stroke="#0c4a6e" stroke-width="2" stroke-linecap="round"/>
+    </svg>

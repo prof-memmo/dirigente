@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <circle cx="110" cy="68" r="36" fill="#bae6fd" stroke="#0c4a6e" stroke-width="2.2"/>
+      <path d="M84 58C96 50 112 52 122 60C132 68 128 84 114 88C98 92 84 78 84 58Z" fill="#86efac" stroke="#14532d" stroke-width="1.6"/>
+      <path d="M128 48C136 52 140 60 138 68" stroke="#14532d" stroke-width="1.6"/>
+      <!-- Mani/archi che abbracciano il globo -->
+      <path d="M44 106C62 128 158 128 176 106" stroke="#e89268" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="44" cy="96" r="11" fill="#fde6c4" stroke="#2c3e50" stroke-width="1.8"/>
+      <circle cx="176" cy="96" r="11" fill="#fed7aa" stroke="#2c3e50" stroke-width="1.8"/>
+      <rect x="86" y="112" width="48" height="20" rx="4" fill="#fef08a" stroke="#854d0e" stroke-width="1.8"/>
+    </svg>

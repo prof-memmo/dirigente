@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Organigramma classi/docenti -->
+      <rect x="30" y="30" width="64" height="40" rx="8" fill="#bbf7d0" stroke="#14532d" stroke-width="2"/>
+      <rect x="126" y="30" width="64" height="40" rx="8" fill="#bae6fd" stroke="#0c4a6e" stroke-width="2"/>
+      <rect x="78" y="90" width="64" height="40" rx="8" fill="#fde68a" stroke="#854d0e" stroke-width="2"/>
+      <path d="M62 70V84H110M158 70V84H110M110 84V90" stroke="#2c3e50" stroke-width="2.2" stroke-linecap="round"/>
+      <!-- Megafono interpello al centro alto -->
+      <circle cx="110" cy="50" r="16" fill="#ffffff" stroke="#d97706" stroke-width="2"/>
+      <path d="M102 52L116 44V58L102 52Z" fill="#e06d5a" stroke="#7f1d1d" stroke-width="1.5"/>
+    </svg>

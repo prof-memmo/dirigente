@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <rect x="46" y="34" width="128" height="78" rx="10" fill="#ffffff" stroke="#1e3a5f" stroke-width="2.2"/>
+      <path d="M32 112H188L178 124H42L32 112Z" fill="#cbd5e1" stroke="#1e3a5f" stroke-width="2"/>
+      <!-- Nodi AI antropocentrici centrati su figura umana -->
+      <circle cx="110" cy="64" r="14" fill="#fde68a" stroke="#854d0e" stroke-width="2"/>
+      <path d="M96 98C96 86 102 82 110 82C118 82 124 86 124 98" fill="#86efac" stroke="#14532d" stroke-width="2"/>
+      <line x1="72" y1="54" x2="96" y2="62" stroke="#0284c7" stroke-width="2" stroke-dasharray="3 2"/>
+      <line x1="148" y1="54" x2="124" y2="62" stroke="#0284c7" stroke-width="2" stroke-dasharray="3 2"/>
+      <line x1="72" y1="86" x2="96" y2="74" stroke="#16a34a" stroke-width="2" stroke-dasharray="3 2"/>
+      <line x1="148" y1="86" x2="124" y2="74" stroke="#16a34a" stroke-width="2" stroke-dasharray="3 2"/>
+      <circle cx="68" cy="52" r="7" fill="#bae6fd" stroke="#0c4a6e" stroke-width="1.6"/>
+      <circle cx="152" cy="52" r="7" fill="#bae6fd" stroke="#0c4a6e" stroke-width="1.6"/>
+      <circle cx="68" cy="88" r="7" fill="#bbf7d0" stroke="#14532d" stroke-width="1.6"/>
+      <circle cx="152" cy="88" r="7" fill="#d8b4fe" stroke="#581c87" stroke-width="1.6"/>
+    </svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Arco inclusivo protettivo -->
+      <path d="M36 84C36 42 70 24 110 24C150 24 184 42 184 84" stroke="#15803d" stroke-width="6" stroke-linecap="round" fill="none"/>
+      <path d="M52 84C52 52 78 38 110 38C142 38 168 52 168 84" stroke="#7dd3fc" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <!-- 3 cerchi BES uniti -->
+      <circle cx="62" cy="106" r="22" fill="#bbf7d0" stroke="#14532d" stroke-width="2"/>
+      <circle cx="110" cy="100" r="24" fill="#fde68a" stroke="#854d0e" stroke-width="2"/>
+      <circle cx="158" cy="106" r="22" fill="#bae6fd" stroke="#0c4a6e" stroke-width="2"/>
+      <path d="M102 100L108 106L120 93" stroke="#854d0e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>

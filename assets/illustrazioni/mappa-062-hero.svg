@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Valigetta / Portfolio DS -->
+      <rect x="38" y="48" width="96" height="74" rx="10" fill="#fde6c4" stroke="#5c3d22" stroke-width="2.2"/>
+      <path d="M68 48V36C68 32 72 30 76 30H96C100 30 104 32 104 36V48" stroke="#5c3d22" stroke-width="2.2"/>
+      <rect x="76" y="76" width="20" height="14" rx="3" fill="#fde047" stroke="#854d0e" stroke-width="1.8"/>
+      <path d="M38 78H76M96 78H134" stroke="#5c3d22" stroke-width="2"/>
+      <!-- Grafico risultato + stella a destra -->
+      <circle cx="164" cy="76" r="28" fill="#dcfce7" stroke="#15803d" stroke-width="2.2"/>
+      <path d="M148 86L158 74L166 80L180 62" stroke="#15803d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>

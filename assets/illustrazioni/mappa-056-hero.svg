@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <rect x="44" y="24" width="102" height="110" rx="10" fill="#ffffff" stroke="#14532d" stroke-width="2.2"/>
+      <rect x="56" y="34" width="78" height="14" rx="4" fill="#d9efd1"/>
+      <rect x="56" y="58" width="62" height="8" rx="3" fill="#86efac"/>
+      <rect x="56" y="72" width="52" height="8" rx="3" fill="#7dd3fc"/>
+      <rect x="56" y="86" width="44" height="8" rx="3" fill="#fde047"/>
+      <rect x="56" y="100" width="34" height="8" rx="3" fill="#fed7aa"/>
+      <rect x="56" y="114" width="24" height="8" rx="3" fill="#fca5a5"/>
+      <!-- Stella d'oro e matita a destra -->
+      <polygon points="166,34 172,48 187,49 175,58 179,72 166,64 153,72 157,58 145,49 160,48" fill="#fde047" stroke="#854d0e" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M148 116L176 88L186 98L158 126L144 130L148 116Z" fill="#bae6fd" stroke="#0c4a6e" stroke-width="2" stroke-linejoin="round"/>
+    </svg>

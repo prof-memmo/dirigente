@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Due pergamene affiancate e connesse -->
+      <rect x="26" y="34" width="72" height="88" rx="8" fill="#dcfce7" stroke="#14532d" stroke-width="2.2"/>
+      <circle cx="62" cy="64" r="16" fill="#fde047" stroke="#854d0e" stroke-width="1.8"/>
+      <path d="M55 64L60 69L70 58" stroke="#14532d" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M40 96H84M40 106H74" stroke="#14532d" stroke-width="2" stroke-linecap="round"/>
+      <rect x="122" y="34" width="72" height="88" rx="8" fill="#e0f2fe" stroke="#0c4a6e" stroke-width="2.2"/>
+      <circle cx="158" cy="64" r="16" fill="#bae6fd" stroke="#0c4a6e" stroke-width="1.8"/>
+      <path d="M150 64H166M158 56V72" stroke="#0c4a6e" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M136 96H180M136 106H170" stroke="#0c4a6e" stroke-width="2" stroke-linecap="round"/>
+      <!-- Cuore equità al centro -->
+      <circle cx="110" cy="78" r="15" fill="#ffffff" stroke="#e06d5a" stroke-width="2"/>
+      <path d="M110 85L103 78C101 76 102 72 105 72C107 72 109 73 110 75C111 73 113 72 115 72C118 72 119 76 117 78L110 85Z" fill="#f87171"/>
+    </svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <circle cx="110" cy="74" r="46" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.2"/>
+      <!-- 12 stelle UE in cerchio -->
+      <circle cx="110" cy="36" r="3" fill="#eab308"/><circle cx="129" cy="41" r="3" fill="#eab308"/>
+      <circle cx="143" cy="55" r="3" fill="#eab308"/><circle cx="148" cy="74" r="3" fill="#eab308"/>
+      <circle cx="143" cy="93" r="3" fill="#eab308"/><circle cx="129" cy="107" r="3" fill="#eab308"/>
+      <circle cx="110" cy="112" r="3" fill="#eab308"/><circle cx="91" cy="107" r="3" fill="#eab308"/>
+      <circle cx="77" cy="93" r="3" fill="#eab308"/><circle cx="72" cy="74" r="3" fill="#eab308"/>
+      <circle cx="77" cy="55" r="3" fill="#eab308"/><circle cx="91" cy="41" r="3" fill="#eab308"/>
+      <!-- Scuola armonica al centro -->
+      <rect x="92" y="68" width="36" height="24" rx="2" fill="#fde6c4" stroke="#2c3e50" stroke-width="1.8"/>
+      <polygon points="88,70 110,52 132,70" fill="#e89268" stroke="#2c3e50" stroke-width="1.8"/>
+      <rect x="105" y="78" width="10" height="14" fill="#a46941" stroke="#2c3e50" stroke-width="1.5"/>
+    </svg>

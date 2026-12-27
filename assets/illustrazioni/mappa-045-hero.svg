@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <rect x="36" y="76" width="148" height="22" rx="8" fill="#d6b38c" stroke="#5c3d22" stroke-width="2"/>
+      <!-- Parte pubblica (sinistra) e RSU (destra) -->
+      <circle cx="64" cy="52" r="14" fill="#fde6c4" stroke="#2c3e50" stroke-width="2"/>
+      <path d="M46 76C46 66 54 62 64 62C74 62 82 66 82 76" fill="#93c5fd" stroke="#1e3a5f" stroke-width="2"/>
+      <circle cx="136" cy="52" r="12" fill="#fed7aa" stroke="#2c3e50" stroke-width="2"/>
+      <circle cx="166" cy="54" r="11" fill="#fde6c4" stroke="#2c3e50" stroke-width="2"/>
+      <path d="M120 76C120 67 127 63 136 63C145 63 152 67 152 76" fill="#86efac" stroke="#14532d" stroke-width="2"/>
+      <path d="M152 76C152 68 158 65 166 65C174 65 180 68 180 76" fill="#fde68a" stroke="#854d0e" stroke-width="2"/>
+      <!-- 3 badge sotto il tavolo -->
+      <rect x="34" y="108" width="44" height="20" rx="10" fill="#bae6fd" stroke="#0c4a6e" stroke-width="1.8"/>
+      <rect x="88" y="108" width="44" height="20" rx="10" fill="#fde68a" stroke="#854d0e" stroke-width="1.8"/>
+      <rect x="142" y="108" width="44" height="20" rx="10" fill="#bbf7d0" stroke="#14532d" stroke-width="1.8"/>
+    </svg>

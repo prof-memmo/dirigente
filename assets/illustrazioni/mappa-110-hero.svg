@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Scuola -->
+      <rect x="34" y="64" width="84" height="60" rx="5" fill="#fde6c4" stroke="#2c3e50" stroke-width="2.2"/>
+      <polygon points="26,66 76,32 126,66" fill="#e89268" stroke="#2c3e50" stroke-width="2.2"/>
+      <rect x="64" y="92" width="24" height="32" rx="3" fill="#a46941" stroke="#2c3e50" stroke-width="1.8"/>
+      <!-- Segnale allerta / gestione crisi a destra -->
+      <polygon points="164,36 196,94 132,94" fill="#fde047" stroke="#991b1b" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M164 56V74M164 82V84" stroke="#991b1b" stroke-width="3.2" stroke-linecap="round"/>
+      <!-- Rete dialogo istituzioni sotto -->
+      <rect x="132" y="106" width="64" height="20" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+      <text x="164" y="120" text-anchor="middle" font-size="9.5" font-weight="800" fill="#1e3a8a">340 c.p.</text>
+    </svg>

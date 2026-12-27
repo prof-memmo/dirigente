@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <path d="M110 20L160 36V76C160 106 138 126 110 138C82 126 60 106 60 76V36L110 20Z" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.4" stroke-linejoin="round"/>
+      <rect x="92" y="46" width="36" height="58" rx="6" fill="#ffffff" stroke="#2c3e50" stroke-width="2"/>
+      <path d="M110 82L101 73C97 69 98 63 103 63C106 63 108 65 110 67C112 65 114 63 117 63C122 63 123 69 119 73L110 82Z" fill="#f87171" stroke="#991b1b" stroke-width="1.6"/>
+      <circle cx="110" cy="96" r="2.5" fill="#2c3e50"/>
+      <!-- Ragazzi protetti ai lati -->
+      <circle cx="40" cy="84" r="12" fill="#fde6c4" stroke="#2c3e50" stroke-width="1.8"/>
+      <circle cx="180" cy="84" r="12" fill="#fed7aa" stroke="#2c3e50" stroke-width="1.8"/>
+      <path d="M26 116C26 105 32 100 40 100C48 100 54 105 54 116" fill="#86efac" stroke="#14532d" stroke-width="1.8"/>
+      <path d="M166 116C166 105 172 100 180 100C188 100 194 105 194 116" fill="#fde68a" stroke="#854d0e" stroke-width="1.8"/>
+    </svg>

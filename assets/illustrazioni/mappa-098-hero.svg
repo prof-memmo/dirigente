@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Azienda agraria / serra a sinistra -->
+      <path d="M26 88V62C26 42 44 32 66 32C88 32 106 42 106 62V88H26Z" fill="#dcfce7" stroke="#15803d" stroke-width="2.2"/>
+      <path d="M66 32V88M26 64H106" stroke="#15803d" stroke-width="1.6"/>
+      <!-- Piantine rigogliose -->
+      <path d="M46 114V92M66 114V88M86 114V92" stroke="#15803d" stroke-width="2.4" stroke-linecap="round"/>
+      <circle cx="46" cy="90" r="6" fill="#86efac" stroke="#14532d" stroke-width="1.5"/>
+      <circle cx="66" cy="86" r="7" fill="#fde047" stroke="#854d0e" stroke-width="1.5"/>
+      <circle cx="86" cy="90" r="6" fill="#86efac" stroke="#14532d" stroke-width="1.5"/>
+      <!-- Libro contabilità economico-patrimoniale a destra -->
+      <rect x="124" y="44" width="70" height="78" rx="8" fill="#ffffff" stroke="#854d0e" stroke-width="2.2"/>
+      <line x1="159" y1="44" x2="159" y2="122" stroke="#854d0e" stroke-width="1.8"/>
+      <path d="M132 64H152M132 78H152M132 92H148" stroke="#14532d" stroke-width="2" stroke-linecap="round"/>
+      <path d="M166 64H186M166 78H186M166 92H182" stroke="#0c4a6e" stroke-width="2" stroke-linecap="round"/>
+    </svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Checklist a sinistra -->
+      <rect x="28" y="32" width="76" height="98" rx="8" fill="#ffffff" stroke="#2c3e50" stroke-width="2.2"/>
+      <rect x="52" y="24" width="28" height="14" rx="4" fill="#d6b38c" stroke="#5c3d22" stroke-width="1.8"/>
+      <path d="M40 56L45 61L54 51M40 78L45 83L54 73M40 100L45 105L54 95" stroke="#15803d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M62 56H92M62 78H92M62 100H86" stroke="#475569" stroke-width="2.2" stroke-linecap="round"/>
+      <!-- Bersaglio SMART a destra -->
+      <circle cx="154" cy="82" r="36" fill="#fbd7cf" stroke="#e06d5a" stroke-width="2"/>
+      <circle cx="154" cy="82" r="24" fill="#ffffff" stroke="#e06d5a" stroke-width="2"/>
+      <circle cx="154" cy="82" r="12" fill="#fde047" stroke="#854d0e" stroke-width="2"/>
+      <!-- Freccia al centro -->
+      <path d="M114 44L152 80" stroke="#0f634d" stroke-width="3.2" stroke-linecap="round"/>
+      <polygon points="154,82 142,80 150,70" fill="#0f634d"/>
+    </svg>

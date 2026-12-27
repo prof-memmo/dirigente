@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
+  <title>La Mappa del Dirigente Scolastico 2027 | Prof. Memmo</title>
+  <meta name="description" content="Manuale Vivente, 114 Mappe Visive, 100 Domande Scomode, Audio Podcast integrato e Grafo Normativo per il Concorso Dirigente Scolastico (DM 194/2022)." />
+
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icon-192.png" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Dirigente 2027" />
+  <meta name="theme-color" content="#ffffff" />
+
+  <!-- Google Fonts identici allo scheletro Prof. Memmo: Julius Sans One + Outfit + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Julius+Sans+One&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- FontAwesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/app.css?v=20261227_v7" />
+
+  <!-- Firebase SDKs Compat (sito indipendente) -->
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-storage-compat.js"></script>
+</head>
+<body>
+
+  <!-- =========================================================================
+       HEADER DELL'ECOSISTEMA PROF. MEMMO (75px · BASE BIANCA · IDENTICO AI TUOI SITI)
+       ========================================================================= -->
+  <header class="app-header no-print" id="main-app-header">
+    <!-- Sinistra: Logo Progetto (identico a 15 Minuti / Ecosistema) -->
+    <div class="header-left">
+      <button type="button" class="header-brand-btn" id="btnHomeBrand" aria-label="Torna alla Home">
+        <img src="assets/branding/mappe-del-dirigente-header.png" alt="Mappe del Dirigente" class="header-game-logo" />
+      </button>
+    </div>
+
+    <!-- Centro: Logo Prof. Memmo (centrato assoluto a 50px) -->
+    <div class="header-center-logo">
+      <div class="header-prof-logo-wrapper" id="btnCenterLogo" title="Torna alla Home">
+        <img src="assets/prof_memmo_dark.png" class="header-prof-logo" alt="Prof. Memmo Logo" />
+      </div>
+    </div>
+
+    <!-- Destra: User Menu Trigger & Dropdown (identico ai tuoi siti) -->
+    <div class="header-right">
+      <div class="user-menu-container">
+        <div class="user-menu-trigger" id="user-menu-trigger" role="button" tabindex="0" aria-expanded="false">
+          <div class="user-avatar-circle">
+            <img id="header-user-avatar" src="assets/icon-192.png" alt="Avatar" />
+          </div>
+          <div class="user-trigger-text">
+            <span class="user-trigger-name" id="header-user-name">ACCEDI</span>
+            <span class="user-trigger-role" id="header-user-role">OSPITE</span>
+          </div>
+          <span class="user-trigger-chevron" aria-hidden="true">
+            <svg class="pm-ico" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+          </span>
+        </div>
+
+        <!-- Dropdown Card Identica ai tuoi siti -->
+        <div class="user-dropdown hidden" id="user-dropdown">
+          <div class="dropdown-user-header">
+            <div class="dropdown-user-title" id="dropdown-user-name">ACCESSO RISERVATO</div>
+            <div class="dropdown-user-subtitle" id="dropdown-user-role-sub">CONCORSO DIRIGENTE 2027</div>
+          </div>
+
+          <div class="dropdown-progress-box">
+            <div class="music-header">
+              <span class="music-label"><svg class="pm-ico" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> PROGRESSO STUDIO</span>
+              <span class="music-link" id="progressBadge">0%</span>
+            </div>
+            <div class="progress-bar-track">
+              <div class="progress-bar-fill" id="progressBarFill" style="width: 0%;"></div>
+            </div>
+          </div>
+
+          <button type="button" class="dropdown-pill-btn btn-login-primary" id="btn-open-login">
+            <svg class="pm-ico" viewBox="0 0 24 24"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg> Accedi
+          </button>
+
+          <button type="button" class="dropdown-pill-btn" id="btn-open-novita-dd">
+            <svg class="pm-ico" viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg> Novità &amp; Domande
+          </button>
+
+          <button type="button" class="dropdown-pill-btn hidden" id="btn-open-admin">
+            <svg class="pm-ico" viewBox="0 0 24 24"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg> Regia Admin &amp; Whitelist
+          </button>
+
+          <button type="button" class="dropdown-pill-btn hidden" id="btn-install-pwa">
+            <svg class="pm-ico" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg> Installa App sul Telefono
+          </button>
+
+          <div class="dropdown-bottom-row">
+            <button type="button" class="dropdown-pill-btn btn-disattiva-musica" id="btn-open-miniguida">
+              <svg class="pm-ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> Guida
+            </button>
+            <button type="button" class="dropdown-pill-btn btn-esci-red hidden" id="btn-logout-dropdown">
+              <svg class="pm-ico" viewBox="0 0 24 24"><path d="M18.36 6.64a9 9 0 1 1-12.73 0"/><line x1="12" y1="2" x2="12" y2="12"/></svg> Esci
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Banner Novità Normative Live -->
+  <div id="liveAlertBar" class="live-alert-bar hidden no-print">
+    <div class="live-alert-inner">
+      <span id="liveAlertText"></span>
+      <button type="button" id="liveAlertBtn" class="btn btn-coral btn-sm">Vedi novità</button>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       MAIN CONTAINER VISTE SPA (.view / .view.active)
+       ========================================================================= -->
+  <main class="main-container" id="main-container">
+
+    <!-- 1. VIEW: WELCOME HOME (BASE BIANCA CON LOGO HERO COME 15 MINUTI) -->
+    <section id="view-welcome" class="view active">
+      <div class="welcome-hero">
+        <img src="assets/branding/mappe-del-dirigente-badge.png" alt="Mappe del Dirigente" class="welcome-hero-logo" />
+        <p class="welcome-subtitle">
+          Manuale discorsivo, mappe visive, audio integrato e domande operative per la preparazione al Concorso Dirigente Scolastico. Scegli un'Area per iniziare:
+        </p>
+      </div>
+
+      <!-- Griglia Compatta 10 Aree -->
+      <div class="aree-grid" id="aree-grid"></div>
+
+      <footer class="view-footer-copyright no-print">
+        <div class="footer-legal-links">
+          <button type="button" class="footer-link-btn" data-legal-modal="privacy">Privacy Policy</button>
+          <button type="button" class="footer-link-btn" data-legal-modal="termini">Termini e Condizioni</button>
+          <button type="button" class="footer-link-btn" data-legal-modal="contatti">Contatti</button>
+        </div>
+        <div class="footer-badge-text-row">
+          <img src="assets/patamu-badge.png" alt="Patamu" class="patamu-footer-badge" style="height: 52px; object-fit: contain; flex-shrink: 0;" />
+          <p class="footer-copy">
+            &copy; 2026 Guglielmo Piersanti. Tutti i contenuti presenti su questo sito sono di proprietà dell'autore e sono protetti tramite deposito e marcatura temporale presso Patamu. I contenuti sono inoltre distribuiti con licenza Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0).
+          </p>
+        </div>
+      </footer>
+    </section>
+
+    <!-- 2. VIEW: INDICE (DIRETTAMENTE IN NAV BAR) -->
+    <section id="view-indice" class="view">
+      <div class="indice-header-bar">
+        <h2 class="indice-title">Indice</h2>
+      </div>
+
+      <div class="browser-bar" id="catalog-browser-bar">
+        <div class="search-row">
+          <input id="searchInput" class="search-input" type="search" placeholder="Cerca legge, articolo, numero o tema (es. 241/90, PTOF, scrutini, sicurezza)..." />
+          <button type="button" id="clearSearchBtn" class="btn btn-sm hidden">✕</button>
+        </div>
+        <div class="area-chips" id="area-chips"></div>
+      </div>
+
+      <div class="catalog-grid" id="catalog-grid"></div>
+
+      <footer class="view-footer-copyright no-print">
+        <div class="footer-legal-links">
+          <button type="button" class="footer-link-btn" data-legal-modal="privacy">Privacy Policy</button>
+          <button type="button" class="footer-link-btn" data-legal-modal="termini">Termini e Condizioni</button>
+          <button type="button" class="footer-link-btn" data-legal-modal="contatti">Contatti</button>
+        </div>
+        <div class="footer-badge-text-row">
+          <img src="assets/patamu-badge.png" alt="Patamu" class="patamu-footer-badge" style="height: 52px; object-fit: contain; flex-shrink: 0;" />
+          <p class="footer-copy">
+            &copy; 2026 Guglielmo Piersanti. Tutti i contenuti presenti su questo sito sono di proprietà dell'autore e sono protetti tramite deposito e marcatura temporale presso Patamu. I contenuti sono inoltre distribuiti con licenza Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0).
+          </p>
+        </div>
+      </footer>
+    </section>
+
+    <!-- 2. VIEW: STUDIO SCHEDA (COMPLETO = GUIDA + MAPPA | SOLO MAPPA | SOLO DISCORSIVA + AUDIO INTEGRATO) -->
+    <section id="view-studio" class="view">
+      <div id="studio-container"></div>
+
+      <footer class="view-footer-copyright no-print">
+        <div class="footer-legal-links">
+          <button type="button" class="footer-link-btn" data-legal-modal="privacy">Privacy Policy</button>
+          <button type="button" class="footer-link-btn" data-legal-modal="termini">Termini e Condizioni</button>
+          <button type="button" class="footer-link-btn" data-legal-modal="contatti">Contatti</button>
+        </div>
+        <div class="footer-badge-text-row">
+          <img src="assets/patamu-badge.png" alt="Patamu" class="patamu-footer-badge" style="height: 52px; object-fit: contain; flex-shrink: 0;" />
+          <p class="footer-copy">
+            &copy; 2026 Guglielmo Piersanti. Tutti i contenuti presenti su questo sito sono di proprietà dell'autore e sono protetti tramite deposito e marcatura temporale presso Patamu. I contenuti sono inoltre distribuiti con licenza Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0).
+          </p>
+        </div>
+      </footer>
+    </section>
+
+    <!-- 3. VIEW: NOVITÀ, GRAFO NORMATIVO, 100 DOMANDE SCOMODE & REGIA ADMIN -->
+    <section id="view-novita" class="view">
+      <div id="novita-container"></div>
+
+      <footer class="view-footer-copyright no-print">
+        <div class="footer-legal-links">
+          <button type="button" class="footer-link-btn" data-legal-modal="privacy">Privacy Policy</button>
+          <button type="button" class="footer-link-btn" data-legal-modal="termini">Termini e Condizioni</button>
+          <button type="button" class="footer-link-btn" data-legal-modal="contatti">Contatti</button>
+        </div>
+        <div class="footer-badge-text-row">
+          <img src="assets/patamu-badge.png" alt="Patamu" class="patamu-footer-badge" style="height: 52px; object-fit: contain; flex-shrink: 0;" />
+          <p class="footer-copy">
+            &copy; 2026 Guglielmo Piersanti. Tutti i contenuti presenti su questo sito sono di proprietà dell'autore e sono protetti tramite deposito e marcatura temporale presso Patamu. I contenuti sono inoltre distribuiti con licenza Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0).
+          </p>
+        </div>
+      </footer>
+    </section>
+
+  </main>
+
+  <!-- =========================================================================
+       MINI-PLAYER AUDIO PERSISTENTE (COMPARE SOLO QUANDO AVVII L'AUDIO DI UNA SCHEDA)
+       ========================================================================= -->
+  <div id="miniPlayer" class="mini-player hidden no-print">
+    <button type="button" id="miniPlayBtn" class="audio-ctl" aria-label="Play/Pausa"><svg class="pm-ico pm-fill" viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4"/></svg></button>
+    <div id="miniPlayerInfo" class="mini-player-info">
+      <div id="miniPlayerTitle" class="mini-player-title">Scheda 001</div>
+      <div id="miniPlayerSub" class="mini-player-sub">Audio integrato</div>
+    </div>
+    <button type="button" id="miniSpeedBtn" class="audio-ctl">1x</button>
+    <button type="button" id="miniNextBtn" class="audio-ctl" title="Scheda successiva"><svg class="pm-ico" viewBox="0 0 24 24"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg></button>
+    <button type="button" id="miniCloseBtn" class="audio-ctl" aria-label="Chiudi audio"><svg class="pm-ico" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+  </div>
+
+  <!-- =========================================================================
+       BOTTOM DOCK NAVIGATION BAR (IDENTICA AI TUOI SITI: 64px MOBILE / FLOATING PILL DESKTOP)
+       ========================================================================= -->
+  <nav class="bottom-bar no-print" id="bottom-bar" aria-label="Navigazione principale">
+    <button type="button" class="tab-item active" data-nav="home" data-tooltip="Home">
+      <svg class="pm-ico" viewBox="0 0 24 24"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V9.5z"/></svg>
+      <span>Home</span>
+    </button>
+    <button type="button" class="tab-item" data-nav="indice" data-tooltip="Indice">
+      <svg class="pm-ico" viewBox="0 0 24 24"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+      <span>Indice</span>
+    </button>
+    <button type="button" class="tab-item" data-nav="completo" data-tooltip="Completo">
+      <svg class="pm-ico" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+      <span>Completo</span>
+    </button>
+    <button type="button" class="tab-item" data-nav="mappe" data-tooltip="Mappe">
+      <svg class="pm-ico" viewBox="0 0 24 24"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+      <span>Mappe</span>
+    </button>
+    <button type="button" class="tab-item" data-nav="discorsiva" data-tooltip="Discorsiva">
+      <svg class="pm-ico" viewBox="0 0 24 24"><line x1="17" y1="10" x2="3" y2="10"/><line x1="21" y1="6" x2="3" y2="6"/><line x1="21" y1="14" x2="3" y2="14"/><line x1="17" y1="18" x2="3" y2="18"/></svg>
+      <span>Discorsiva</span>
+    </button>
+    <button type="button" class="tab-item" data-nav="novita" data-tooltip="Novità">
+      <svg class="pm-ico" viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+      <span>Novità</span>
+      <span id="novitaDot" class="nav-dot hidden"></span>
+    </button>
+  </nav>
+
+  <!-- =========================================================================
+       MODALE LOGIN PROFILO AUTORIZZATO
+       ========================================================================= -->
+  <div id="login-modal" class="modal-overlay hidden no-print" role="dialog" aria-modal="true" aria-labelledby="login-modal-title">
+    <div class="modal-card">
+      <button type="button" class="modal-close-btn" id="closeLoginModalBtn" aria-label="Chiudi"><svg class="pm-ico" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+      <div style="text-align:center;margin-bottom:14px;">
+        <img src="assets/prof_memmo_dark.png" alt="Prof. Memmo" style="height:54px;object-fit:contain;" />
+        <h2 id="login-modal-title" style="margin:8px 0 4px;font-size:1.15rem;color:#1d4ed8;">Accesso Profilo Autorizzato</h2>
+        <p style="margin:0;font-size:13px;color:#475569;font-family:var(--font-body);">Accedi una sola volta sul telefono: resterai connesso per aprire subito ogni QR Code del manuale.</p>
+      </div>
+      <form id="loginForm" class="auth-form">
+        <div>
+          <label for="loginEmail">Email autorizzata</label>
+          <input id="loginEmail" type="email" autocomplete="email" placeholder="nome.cognome@esempio.it" required />
+        </div>
+        <div>
+          <label for="loginPassword">Password</label>
+          <input id="loginPassword" type="password" autocomplete="current-password" placeholder="••••••••" required />
+        </div>
+        <button id="loginSubmitBtn" type="submit" class="dropdown-pill-btn btn-login-primary" style="margin-top:4px;">
+          <svg class="pm-ico" viewBox="0 0 24 24"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg> Accedi
+        </button>
+      </form>
+      <div id="authMessage" class="auth-msg hidden"></div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       MODALE MINIGUIDA & NOTE LEGALI
+       ========================================================================= -->
+  <div id="miniguida-modal" class="modal-overlay hidden no-print" role="dialog" aria-modal="true" aria-labelledby="guide-modal-title">
+    <div class="modal-card">
+      <button type="button" class="modal-close-btn" id="closeMiniguidaBtn" aria-label="Chiudi"><svg class="pm-ico" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+      <h2 id="guide-modal-title" style="margin:0 0 12px;font-size:1.15rem;color:#1d4ed8;">
+        Miniguida · Dirigente 2027
+      </h2>
+      <div id="miniguida-body" style="font-family:var(--font-body);font-size:13.8px;line-height:1.55;color:#1e293b;display:flex;flex-direction:column;gap:9px;"></div>
+    </div>
+  </div>
+
+  <!-- Modali Legali Ufficiali Prof. Memmo (identiche a tutti i tuoi siti) + fallback offline locale -->
+  <script src="https://prof-memmo.github.io/prof-memmo-gestione-siti/shared/legal-modal.js?v=20261020_legal"></script>
+  <script src="data/manuale-data.js?v=20261227_v7"></script>
+  <script src="js/firebase-config.js?v=20261227_v7"></script>
+  <script src="js/legal-modal.js?v=20261227_v7"></script>
+  <script src="js/app.js?v=20261227_v7"></script>
+</body>
+</html>

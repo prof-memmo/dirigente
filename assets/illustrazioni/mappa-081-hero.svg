@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <rect x="44" y="24" width="104" height="112" rx="9" fill="#ffffff" stroke="#1e3a5f" stroke-width="2.2"/>
+      <rect x="56" y="34" width="80" height="14" rx="4" fill="#fde68a"/>
+      <rect x="56" y="56" width="36" height="22" rx="4" fill="#d7effc" stroke="#0c4a6e" stroke-width="1.4"/>
+      <rect x="100" y="56" width="36" height="22" rx="4" fill="#d9efd1" stroke="#14532d" stroke-width="1.4"/>
+      <rect x="56" y="84" width="36" height="22" rx="4" fill="#fbd7cf" stroke="#991b1b" stroke-width="1.4"/>
+      <rect x="100" y="84" width="36" height="22" rx="4" fill="#e7dcf8" stroke="#581c87" stroke-width="1.4"/>
+      <path d="M58 120C70 114 82 126 96 118" stroke="#0f634d" stroke-width="2.4" stroke-linecap="round"/>
+      <!-- Penna stilografica a destra -->
+      <path d="M164 42L186 64L154 114L142 120L148 106L164 42Z" fill="#fde047" stroke="#854d0e" stroke-width="2" stroke-linejoin="round"/>
+    </svg>

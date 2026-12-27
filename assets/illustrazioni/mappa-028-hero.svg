@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Report trasparente su schermo/portale -->
+      <rect x="36" y="28" width="96" height="72" rx="8" fill="#ffffff" stroke="#2c3e50" stroke-width="2.2"/>
+      <rect x="44" y="36" width="80" height="12" rx="4" fill="#d9efd1"/>
+      <rect x="48" y="56" width="18" height="32" rx="3" fill="#86efac" stroke="#14532d" stroke-width="1.5"/>
+      <rect x="72" y="64" width="18" height="24" rx="3" fill="#7dd3fc" stroke="#0c4a6e" stroke-width="1.5"/>
+      <rect x="96" y="52" width="18" height="36" rx="3" fill="#fde047" stroke="#854d0e" stroke-width="1.5"/>
+      <path d="M68 100L62 114H106L100 100" fill="#e2e8f0" stroke="#2c3e50" stroke-width="2"/>
+      <!-- Comunità che riceve -->
+      <path d="M136 62L156 54M136 72L158 72M136 82L156 90" stroke="#d97706" stroke-width="2.4" stroke-linecap="round"/>
+      <circle cx="176" cy="54" r="10" fill="#fde6c4" stroke="#2c3e50" stroke-width="1.8"/>
+      <circle cx="176" cy="90" r="10" fill="#fed7aa" stroke="#2c3e50" stroke-width="1.8"/>
+      <path d="M162 78C162 69 168 65 176 65C184 65 190 69 190 78" fill="#93c5fd" stroke="#1e3a5f" stroke-width="1.8"/>
+      <path d="M162 114C162 105 168 101 176 101C184 101 190 105 190 114" fill="#86efac" stroke="#14532d" stroke-width="1.8"/>
+    </svg>

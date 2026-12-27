@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Casco giallo sicurezza -->
+      <path d="M44 82C44 54 64 38 92 38C120 38 140 54 140 82H44Z" fill="#fde047" stroke="#854d0e" stroke-width="2.4"/>
+      <rect x="34" y="80" width="116" height="12" rx="6" fill="#facc15" stroke="#854d0e" stroke-width="2.2"/>
+      <path d="M92 38V80" stroke="#854d0e" stroke-width="2"/>
+      <!-- Cartello DVR / emergenza verde a destra -->
+      <rect x="136" y="56" width="56" height="70" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2.2"/>
+      <path d="M152 78L162 88L178 70" stroke="#15803d" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M148 104H180M148 114H172" stroke="#14532d" stroke-width="2.2" stroke-linecap="round"/>
+      <!-- Croce primo soccorso in basso a sinistra -->
+      <circle cx="64" cy="116" r="16" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+      <rect x="56" y="113" width="16" height="6" rx="1.5" fill="#dc2626"/>
+      <rect x="61" y="108" width="6" height="16" rx="1.5" fill="#dc2626"/>
+    </svg>

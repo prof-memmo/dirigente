@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Valigetta primo soccorso -->
+      <rect x="34" y="48" width="96" height="72" rx="10" fill="#ffffff" stroke="#991b1b" stroke-width="2.4"/>
+      <path d="M64 48V38C64 34 68 32 72 32H92C96 32 100 34 100 38V48" stroke="#991b1b" stroke-width="2.4"/>
+      <rect x="74" y="64" width="16" height="40" rx="3" fill="#f87171"/>
+      <rect x="62" y="76" width="40" height="16" rx="3" fill="#f87171"/>
+      <!-- Badge 48h INAIL a destra -->
+      <circle cx="162" cy="84" r="28" fill="#fef08a" stroke="#854d0e" stroke-width="2.4"/>
+      <text x="162" y="89" text-anchor="middle" font-size="14" font-weight="900" fill="#713f12">48h</text>
+      <circle cx="162" cy="40" r="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+      <path d="M158 40L161 43L167 37" stroke="#15803d" stroke-width="2" stroke-linecap="round"/>
+    </svg>

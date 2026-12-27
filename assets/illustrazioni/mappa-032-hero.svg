@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <rect x="34" y="24" width="152" height="46" rx="8" fill="#ffffff" stroke="#2c3e50" stroke-width="2"/>
+      <rect x="44" y="34" width="66" height="26" rx="4" fill="#d7effc" stroke="#0c4a6e" stroke-width="1.6"/>
+      <circle cx="144" cy="47" r="14" fill="#fde68a" stroke="#854d0e" stroke-width="1.6"/>
+      <path d="M144 37V47L151 50" stroke="#854d0e" stroke-width="1.8" stroke-linecap="round"/>
+      <!-- Banchi modulari ad isola -->
+      <circle cx="72" cy="104" r="22" fill="#bbf7d0" stroke="#14532d" stroke-width="2"/>
+      <circle cx="72" cy="104" r="9" fill="#ffffff" stroke="#14532d" stroke-width="1.5"/>
+      <circle cx="148" cy="104" r="22" fill="#fed7aa" stroke="#7c2d12" stroke-width="2"/>
+      <circle cx="148" cy="104" r="9" fill="#ffffff" stroke="#7c2d12" stroke-width="1.5"/>
+      <path d="M96 104H124" stroke="#d97706" stroke-width="2.4" stroke-dasharray="4 3"/>
+    </svg>

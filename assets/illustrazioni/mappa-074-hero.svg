@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <rect x="64" y="34" width="76" height="92" rx="8" fill="#ffffff" stroke="#2c3e50" stroke-width="2.2"/>
+      <path d="M78 56H126M78 70H126M78 84H114" stroke="#475569" stroke-width="2.2" stroke-linecap="round"/>
+      <!-- Freccia riesame curva intorno -->
+      <path d="M46 80A56 56 0 0 1 110 24" stroke="#0284c7" stroke-width="4.5" stroke-linecap="round"/>
+      <polygon points="116,24 104,18 106,30" fill="#0284c7"/>
+      <path d="M164 80A56 56 0 0 1 100 136" stroke="#e06d5a" stroke-width="4.5" stroke-linecap="round"/>
+      <polygon points="94,136 106,130 104,142" fill="#e06d5a"/>
+      <!-- Badge 12 mesi / orologio -->
+      <circle cx="164" cy="48" r="18" fill="#fef08a" stroke="#854d0e" stroke-width="2"/>
+      <path d="M164 38V48L171 52" stroke="#854d0e" stroke-width="2.2" stroke-linecap="round"/>
+    </svg>

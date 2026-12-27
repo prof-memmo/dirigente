@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Finestra trasparente aperta -->
+      <rect x="38" y="28" width="104" height="96" rx="10" fill="#ffffff" stroke="#0c4a6e" stroke-width="2.2"/>
+      <rect x="48" y="38" width="84" height="16" rx="4" fill="#d9efd1"/>
+      <rect x="48" y="62" width="38" height="24" rx="4" fill="#e0f2fe" stroke="#0c4a6e" stroke-width="1.5"/>
+      <rect x="94" y="62" width="38" height="24" rx="4" fill="#fef3c7" stroke="#854d0e" stroke-width="1.5"/>
+      <path d="M50 100H128M50 110H110" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+      <!-- Occhio / Lente trasparenza a destra -->
+      <circle cx="164" cy="82" r="24" fill="#bbf7d0" stroke="#15803d" stroke-width="2.4"/>
+      <path d="M148 82C154 72 174 72 180 82C174 92 154 92 148 82Z" fill="#ffffff" stroke="#14532d" stroke-width="2"/>
+      <circle cx="164" cy="82" r="5" fill="#14532d"/>
+    </svg>

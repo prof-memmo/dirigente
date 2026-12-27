@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Pullman scolastico pastello -->
+      <rect x="28" y="54" width="128" height="60" rx="12" fill="#fde047" stroke="#854d0e" stroke-width="2.4"/>
+      <rect x="40" y="64" width="24" height="22" rx="4" fill="#bae6fd" stroke="#0c4a6e" stroke-width="1.6"/>
+      <rect x="70" y="64" width="24" height="22" rx="4" fill="#bae6fd" stroke="#0c4a6e" stroke-width="1.6"/>
+      <rect x="100" y="64" width="24" height="22" rx="4" fill="#bae6fd" stroke="#0c4a6e" stroke-width="1.6"/>
+      <rect x="130" y="64" width="18" height="28" rx="4" fill="#e0f2fe" stroke="#0c4a6e" stroke-width="1.6"/>
+      <circle cx="56" cy="116" r="12" fill="#334155" stroke="#0f172a" stroke-width="2"/>
+      <circle cx="56" cy="116" r="5" fill="#e2e8f0"/>
+      <circle cx="128" cy="116" r="12" fill="#334155" stroke="#0f172a" stroke-width="2"/>
+      <circle cx="128" cy="116" r="5" fill="#e2e8f0"/>
+      <!-- Pin destinazione a destra -->
+      <path d="M178 36C166 36 158 44 158 55C158 70 178 90 178 90C178 90 198 70 198 55C198 44 190 36 178 36Z" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+      <circle cx="178" cy="55" r="7" fill="#ffffff" stroke="#991b1b" stroke-width="1.6"/>
+    </svg>

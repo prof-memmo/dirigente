@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Corona stelle UE in alto -->
+      <circle cx="110" cy="48" r="24" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+      <circle cx="110" cy="30" r="2.6" fill="#eab308"/><circle cx="123" cy="35" r="2.6" fill="#eab308"/>
+      <circle cx="128" cy="48" r="2.6" fill="#eab308"/><circle cx="123" cy="61" r="2.6" fill="#eab308"/>
+      <circle cx="110" cy="66" r="2.6" fill="#eab308"/><circle cx="97" cy="61" r="2.6" fill="#eab308"/>
+      <circle cx="92" cy="48" r="2.6" fill="#eab308"/><circle cx="97" cy="35" r="2.6" fill="#eab308"/>
+      <path d="M102 48L108 54L119 42" stroke="#1d4ed8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Due canali: FSE+ (sinistra, persone) e FESR/PNRR (destra, lab/computer) -->
+      <path d="M90 66L60 88M130 66L160 88" stroke="#d97706" stroke-width="2.4" stroke-dasharray="4 3"/>
+      <rect x="26" y="88" width="68" height="44" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+      <circle cx="48" cy="105" r="7" fill="#fde6c4" stroke="#2c3e50" stroke-width="1.6"/>
+      <circle cx="72" cy="105" r="7" fill="#fed7aa" stroke="#2c3e50" stroke-width="1.6"/>
+      <path d="M36 125C36 117 42 114 48 114C54 114 60 117 60 125M60 125C60 117 66 114 72 114C78 114 84 117 84 125" stroke="#14532d" stroke-width="1.8"/>
+      <rect x="126" y="88" width="68" height="44" rx="8" fill="#fef3c7" stroke="#854d0e" stroke-width="2"/>
+      <rect x="138" y="96" width="44" height="24" rx="3" fill="#ffffff" stroke="#0c4a6e" stroke-width="1.8"/>
+      <path d="M132 124H188" stroke="#0c4a6e" stroke-width="2.4" stroke-linecap="round"/>
+    </svg>

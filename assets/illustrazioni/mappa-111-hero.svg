@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Sistema integrato: scuola statale + paritaria -->
+      <rect x="26" y="62" width="60" height="58" rx="5" fill="#bae6fd" stroke="#0c4a6e" stroke-width="2"/>
+      <polygon points="20,64 56,38 92,64" fill="#7dd3fc" stroke="#0c4a6e" stroke-width="2"/>
+      <rect x="134" y="62" width="60" height="58" rx="5" fill="#bbf7d0" stroke="#14532d" stroke-width="2"/>
+      <polygon points="128,64 164,38 200,64" fill="#86efac" stroke="#14532d" stroke-width="2"/>
+      <!-- Ponte L. 62/2000 + stella studente-atleta -->
+      <path d="M88 86H132" stroke="#d97706" stroke-width="3.2" stroke-linecap="round"/>
+      <circle cx="110" cy="48" r="20" fill="#fef08a" stroke="#854d0e" stroke-width="2.2"/>
+      <polygon points="110,34 114,44 125,45 117,52 119,62 110,56 101,62 103,52 95,45 106,44" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+    </svg>

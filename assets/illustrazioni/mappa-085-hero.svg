@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <path d="M110 24V118M82 118H138M62 42H158" stroke="#2c3e50" stroke-width="2.8" stroke-linecap="round"/>
+      <circle cx="110" cy="24" r="6" fill="#fde047" stroke="#854d0e" stroke-width="2"/>
+      <!-- Piatto sinistro PU (357) -->
+      <path d="M66 42L50 76H82L66 42Z" fill="#bae6fd" stroke="#0c4a6e" stroke-width="2" stroke-linejoin="round"/>
+      <rect x="34" y="84" width="64" height="24" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+      <text x="66" y="100" text-anchor="middle" font-size="10.5" font-weight="800" fill="#1e3a8a">PU · 357</text>
+      <!-- Piatto destro IPS (358) -->
+      <path d="M154 42L138 76H170L154 42Z" fill="#bbf7d0" stroke="#14532d" stroke-width="2" stroke-linejoin="round"/>
+      <rect x="122" y="84" width="64" height="24" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+      <text x="154" y="100" text-anchor="middle" font-size="10.5" font-weight="800" fill="#14532d">IPS · 358</text>
+    </svg>

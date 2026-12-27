@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Libro PTOF aperto -->
+      <path d="M34 52C58 44 88 46 110 58C132 46 162 44 186 52V124C162 116 132 118 110 130C88 118 58 116 34 124V52Z" fill="#ffffff" stroke="#2c3e50" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M110 58V130" stroke="#2c3e50" stroke-width="2"/>
+      <!-- 5 segnalibri pastello in alto -->
+      <rect x="46" y="34" width="14" height="18" rx="3" fill="#86efac" stroke="#14532d" stroke-width="1.6"/>
+      <rect x="66" y="30" width="14" height="20" rx="3" fill="#7dd3fc" stroke="#0c4a6e" stroke-width="1.6"/>
+      <rect x="86" y="34" width="14" height="18" rx="3" fill="#fde047" stroke="#854d0e" stroke-width="1.6"/>
+      <rect x="122" y="34" width="14" height="18" rx="3" fill="#fca5a5" stroke="#991b1b" stroke-width="1.6"/>
+      <rect x="142" y="30" width="14" height="20" rx="3" fill="#d8b4fe" stroke="#581c87" stroke-width="1.6"/>
+      <!-- Righe interne -->
+      <path d="M48 70H96M48 82H96M48 94H88M48 106H92" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+      <rect x="124" y="66" width="46" height="28" rx="4" fill="#d9efd1" stroke="#15803d" stroke-width="1.6"/>
+      <path d="M132 86L142 76L150 82L162 72" stroke="#14532d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M124 106H168" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+    </svg>

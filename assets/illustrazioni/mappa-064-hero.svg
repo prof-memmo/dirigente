@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <circle cx="80" cy="76" r="42" fill="#bae6fd" stroke="#0c4a6e" stroke-width="2.2"/>
+      <ellipse cx="80" cy="76" rx="20" ry="42" stroke="#0c4a6e" stroke-width="1.6" fill="none"/>
+      <line x1="38" y1="76" x2="122" y2="76" stroke="#0c4a6e" stroke-width="1.6"/>
+      <path d="M56 54C66 50 76 58 72 70C68 82 54 84 52 72Z" fill="#86efac" stroke="#14532d" stroke-width="1.4"/>
+      <path d="M90 62C102 60 112 72 106 86C100 94 88 90 88 78Z" fill="#86efac" stroke="#14532d" stroke-width="1.4"/>
+      <!-- Grafico comparativo a destra -->
+      <rect x="134" y="42" width="60" height="74" rx="8" fill="#ffffff" stroke="#2c3e50" stroke-width="2"/>
+      <rect x="144" y="84" width="10" height="22" rx="2" fill="#fca5a5"/>
+      <rect x="159" y="68" width="10" height="38" rx="2" fill="#fde047"/>
+      <rect x="174" y="54" width="10" height="52" rx="2" fill="#86efac"/>
+    </svg>

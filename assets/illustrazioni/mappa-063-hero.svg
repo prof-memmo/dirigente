@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Tavolo ovale con 7 sedie/membri stilizzati -->
+      <ellipse cx="110" cy="84" rx="58" ry="26" fill="#fef3c7" stroke="#854d0e" stroke-width="2.2"/>
+      <circle cx="110" cy="36" r="12" fill="#93c5fd" stroke="#1e3a5f" stroke-width="2"/>
+      <circle cx="64" cy="48" r="10" fill="#86efac" stroke="#14532d" stroke-width="1.8"/>
+      <circle cx="156" cy="48" r="10" fill="#86efac" stroke="#14532d" stroke-width="1.8"/>
+      <circle cx="42" cy="84" r="10" fill="#86efac" stroke="#14532d" stroke-width="1.8"/>
+      <circle cx="178" cy="84" r="10" fill="#fde047" stroke="#854d0e" stroke-width="1.8"/>
+      <circle cx="78" cy="126" r="10" fill="#fed7aa" stroke="#7c2d12" stroke-width="1.8"/>
+      <circle cx="142" cy="126" r="10" fill="#fed7aa" stroke="#7c2d12" stroke-width="1.8"/>
+      <path d="M98 84L107 92L124 76" stroke="#15803d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>

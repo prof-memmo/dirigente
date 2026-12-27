@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" fill="none">
+  <ellipse cx="110" cy="134" rx="88" ry="18" fill="#e6f4ea" opacity="0.85"/>
+  <circle cx="52" cy="54" r="34" fill="#e0f2fe" opacity="0.55"/>
+  <circle cx="168" cy="56" r="32" fill="#fef3c7" opacity="0.6"/>
+
+      <!-- Fumetti dialogo -->
+      <rect x="28" y="24" width="66" height="36" rx="14" fill="#bae6fd" stroke="#0c4a6e" stroke-width="2"/>
+      <path d="M48 60L42 70L58 60" fill="#bae6fd" stroke="#0c4a6e" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M42 38H80M42 46H70" stroke="#0c4a6e" stroke-width="2" stroke-linecap="round"/>
+      <rect x="126" y="24" width="66" height="36" rx="14" fill="#bbf7d0" stroke="#14532d" stroke-width="2"/>
+      <path d="M172 60L178 70L162 60" fill="#bbf7d0" stroke="#14532d" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M140 38H178M140 46H168" stroke="#14532d" stroke-width="2" stroke-linecap="round"/>
+      <!-- Ponte / accordo centrale -->
+      <circle cx="110" cy="42" r="14" fill="#fde047" stroke="#854d0e" stroke-width="2"/>
+      <path d="M104 42L108 46L117 37" stroke="#854d0e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Due persone al tavolo -->
+      <circle cx="62" cy="86" r="13" fill="#fde6c4" stroke="#2c3e50" stroke-width="2"/>
+      <path d="M40 128C40 112 49 104 62 104C75 104 84 112 84 128" fill="#93c5fd" stroke="#1e3a5f" stroke-width="2"/>
+      <circle cx="158" cy="86" r="13" fill="#fed7aa" stroke="#2c3e50" stroke-width="2"/>
+      <path d="M136 128C136 112 145 104 158 104C171 104 180 112 180 128" fill="#86efac" stroke="#14532d" stroke-width="2"/>
+      <rect x="52" y="124" width="116" height="12" rx="5" fill="#d6b38c" stroke="#5c3d22" stroke-width="2"/>
+      <path d="M88 116C98 112 122 112 132 116" stroke="#d97706" stroke-width="3" stroke-linecap="round"/>
+    </svg>
