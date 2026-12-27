@@ -1,10 +1,11 @@
-const CACHE_NAME = 'dirigente-2027-v3';
+const CACHE_NAME = 'dirigente-2027-v4';
 const CORE_ASSETS = [
   './',
   './index.html',
   './manifest.json',
   './css/app.css',
   './js/firebase-config.js',
+  './js/legal-modal.js',
   './js/app.js',
   './data/manuale-data.js',
   './assets/prof_memmo_dark.png',
@@ -37,6 +38,27 @@ self.addEventListener('fetch', (event) => {
   ) {
     return;
   }
+
+  // Network-First per HTML/JS/CSS/JSON così gli aggiornamenti arrivano subito senza cache stantia
+  const isCode = event.request.mode === 'navigate' ||
+    /\.(html|js|css|json)(\?|$)/i.test(url.pathname);
+
+  if (isCode) {
+    event.respondWith(
+      fetch(event.request)
+        .then((res) => {
+          if (res && res.status === 200) {
+            const clone = res.clone();
+            caches.open(CACHE_NAME).then((c) => c.put(event.request, clone));
+          }
+          return res;
+        })
+        .catch(() => caches.match(event.request))
+    );
+    return;
+  }
+
+  // Cache-First per asset statici pesanti (audio, illustrazioni, loghi)
   event.respondWith(
     caches.match(event.request).then((cached) => {
       if (cached) return cached;
