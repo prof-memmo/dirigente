@@ -88,12 +88,22 @@
   }
 
   function isAuthorizedForContent() {
-    if (FB.isLocalHost) return true;
     return Boolean(state.user && state.user.authorized);
   }
   function isAdmin() {
-    if (FB.isLocalHost) return true;
-    return Boolean(state.user && state.user.role === "admin");
+    return Boolean(state.user && state.user.authorized && state.user.role === "admin");
+  }
+
+  function renderAccessGateHTML(subtitle) {
+    return `
+      <div class="gate-card">
+        <img src="assets/prof_memmo_dark.png" alt="Prof. Memmo" style="height:56px;object-fit:contain;margin-bottom:8px;" />
+        <h2 style="margin:0 0 8px;color:#1d4ed8;">Accesso Riservato</h2>
+        <p style="font-size:14px;color:#475569;margin:0 0 16px;line-height:1.5;">${subtitle}</p>
+        <button type="button" class="dropdown-pill-btn btn-login-primary" data-gate-login="1" style="max-width:280px;margin:0 auto;">
+          ${SVG.login} Accedi con Codice Personale
+        </button>
+      </div>`;
   }
 
   function parseQueryParams() {
@@ -207,16 +217,15 @@
 
   function updateUserHeaderUI() {
     const isLogged = Boolean(state.user && state.user.authorized);
-    const localAdm = FB.isLocalHost && !isLogged;
-    const nameTxt = isLogged ? state.user.nome.toUpperCase() : (localAdm ? "PROF. MEMMO" : "ACCEDI");
+    const nameTxt = isLogged ? state.user.nome.toUpperCase() : "ACCEDI";
     const roleTxt = isLogged
       ? (state.user.role === "admin" ? "AMMINISTRATORE" : "PROFILO AUTORIZZATO")
-      : (localAdm ? "ANTEPRIMA LOCALE" : "OSPITE");
+      : "OSPITE";
 
     $("header-user-name").textContent = nameTxt;
     $("header-user-role").textContent = roleTxt;
-    $("dropdown-user-name").textContent = nameTxt;
-    $("dropdown-user-role-sub").textContent = roleTxt;
+    $("dropdown-user-name").textContent = isLogged ? nameTxt : "ACCESSO RISERVATO";
+    $("dropdown-user-role-sub").textContent = isLogged ? roleTxt : "CONCORSO DIRIGENTE 2027";
     $("btn-open-login").classList.toggle("hidden", isLogged);
     $("btn-logout-dropdown").classList.toggle("hidden", !isLogged);
     $("btn-open-admin").classList.toggle("hidden", !isAdmin());
@@ -452,6 +461,27 @@
     }
   }
 
+  function updateMediaSession(sc) {
+    if (!("mediaSession" in navigator) || !sc) return;
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: `Scheda ${sc.id} · ${sc.titolo}`,
+        artist: "Prof. Memmo · Mappe del Dirigente",
+        album: sc.area_nome,
+        artwork: [
+          { src: "assets/icon-192.png", sizes: "192x192", type: "image/png" },
+          { src: "assets/icon-512.png", sizes: "512x512", type: "image/png" }
+        ]
+      });
+      navigator.mediaSession.playbackState = state.audio.playing ? "playing" : "paused";
+      navigator.mediaSession.setActionHandler("play", () => togglePlayForScheda(sc.id, state.audio.playlistArea));
+      navigator.mediaSession.setActionHandler("pause", () => togglePlayForScheda(sc.id, state.audio.playlistArea));
+      navigator.mediaSession.setActionHandler("seekbackward", () => seekAudio(-10, sc.id));
+      navigator.mediaSession.setActionHandler("seekforward", () => seekAudio(10, sc.id));
+      navigator.mediaSession.setActionHandler("nexttrack", () => playNextScheda());
+    } catch (_) {}
+  }
+
   function syncAudioUI() {
     const a = state.audio;
     const posText = a.engine === "html5"
@@ -459,6 +489,7 @@
       : `Parte ${Math.min(a.speechIdx + 1, a.speechChunks.length || 1)} / ${a.speechChunks.length || 1}`;
     if (a.activeId) {
       const sc = getEffectiveScheda(a.activeId);
+      updateMediaSession(sc);
       $("miniPlayBtn").innerHTML = a.playing ? SVG.pause : SVG.play;
       $("miniSpeedBtn").textContent = `${a.speed}x`;
       $("miniPlayerTitle").textContent = sc ? `Scheda ${sc.id} · ${sc.titolo}` : "";
@@ -497,7 +528,7 @@
   // ---------------- RENDER HOME (ESSENZIALE, ZERO-SCROLL, SENZA DUPLICATI) ----------------
   function renderWelcome() {
     $("aree-grid").innerHTML = state.data.ambiti.map(a => `
-      <button type="button" class="area-card" data-open-area-indice="${a.codice}">
+      <button type="button" class="area-card" style="border-top-color:${esc(a.colore)}" data-open-area-indice="${a.codice}">
         <span class="area-card-badge" style="background:${esc(a.colore)}">${a.codice === "EXTRA" ? "PROVE & CASI" : "AREA " + a.codice}</span>
         <strong>${esc(a.nome_breve)}</strong>
         <span>${esc(a.range)}</span>
@@ -514,8 +545,18 @@
     });
   }
 
-  // ---------------- RENDER INDICE (IN NAV BAR) ----------------
+  // ---------------- RENDER INDICE (PROTETTO SE DISCONNESSO) ----------------
   function renderIndice() {
+    const bar = $("catalog-browser-bar");
+    const grid = $("catalog-grid");
+    if (!isAuthorizedForContent()) {
+      if (bar) bar.classList.add("hidden");
+      grid.innerHTML = renderAccessGateHTML("Inserisci il tuo codice personale per consultare l'Indice completo e aprire tutte le schede, le mappe e gli audio.");
+      grid.querySelectorAll("[data-gate-login]").forEach(b => b.addEventListener("click", openLoginModal));
+      return;
+    }
+    if (bar) bar.classList.remove("hidden");
+
     $("area-chips").innerHTML = [
       `<button type="button" class="area-chip ${state.areaFilter === "ALL" ? "active" : ""}" data-select-area="ALL">Tutte</button>`,
       ...state.data.ambiti.map(a =>
@@ -687,20 +728,8 @@
     if (!sc) { showView("view-welcome"); return; }
 
     if (!isAuthorizedForContent()) {
-      container.innerHTML = `
-        <div class="reader-nav">
-          <button type="button" class="btn btn-sm" id="backHomeBtn">${SVG.back} Torna all'Elenco</button>
-        </div>
-        <div class="gate-card">
-          <img src="assets/prof_memmo_dark.png" alt="Prof. Memmo" style="height:60px;object-fit:contain;margin-bottom:8px;" />
-          <h2 style="margin:0 0 8px;color:#1d4ed8;">Contenuto Riservato ai Profili Autorizzati</h2>
-          <p style="font-size:14px;color:#475569;margin:0 0 16px;">Accedi una sola volta per aprire <strong>Scheda ${sc.id} · ${esc(sc.titolo)}</strong> e tutti i QR Code futuri.</p>
-          <button type="button" class="dropdown-pill-btn btn-login-primary" id="gateOpenLoginBtn" style="max-width:280px;margin:0 auto;">
-            ${SVG.login} Accedi con Profilo Autorizzato
-          </button>
-        </div>`;
-      $("backHomeBtn").addEventListener("click", () => { showView("view-welcome"); renderWelcome(); });
-      $("gateOpenLoginBtn").addEventListener("click", openLoginModal);
+      container.innerHTML = renderAccessGateHTML(`Inserisci il tuo codice personale una sola volta per aprire <strong>Scheda ${sc.id}</strong> e tutti i QR Code del manuale.`);
+      container.querySelectorAll("[data-gate-login]").forEach(b => b.addEventListener("click", openLoginModal));
       return;
     }
 
@@ -801,9 +830,14 @@
     });
   }
 
-  // ---------------- RENDER NOVITÀ, GRAFO, 100 FAQ & ADMIN ----------------
+  // ---------------- RENDER NOVITÀ, GRAFO, 100 FAQ & ADMIN (PROTETTO SE DISCONNESSO) ----------------
   function renderNovita() {
     const container = $("novita-container");
+    if (!isAuthorizedForContent()) {
+      container.innerHTML = renderAccessGateHTML("Inserisci il tuo codice personale per consultare le Novità normative, il Grafo delle norme e le 100 Domande Scomode.");
+      container.querySelectorAll("[data-gate-login]").forEach(b => b.addEventListener("click", openLoginModal));
+      return;
+    }
     const tabs = `
       <div class="subtabs">
         <button type="button" class="subtab ${state.novitaTab === "updates" ? "active" : ""}" data-ntab="updates">🔔 Novità (${state.updates.length})</button>
@@ -1125,7 +1159,7 @@
     $("btn-share-colleague").addEventListener("click", () => {
       openInfoModal("invita");
     });
-    $("btn-install-pwa").addEventListener("click", async () => {
+    async function triggerInstallApp() {
       $("user-dropdown").classList.add("hidden");
       if (deferredInstallPrompt) {
         deferredInstallPrompt.prompt();
@@ -1134,12 +1168,15 @@
       } else {
         openInfoModal("installa");
       }
-    });
+    }
+    $("btn-install-pwa").addEventListener("click", triggerInstallApp);
+    if ($("btn-home-install-pwa")) $("btn-home-install-pwa").addEventListener("click", triggerInstallApp);
     $("btn-open-miniguida").addEventListener("click", () => openInfoModal("miniguida"));
     $("btn-open-novita-dd").addEventListener("click", () => { $("user-dropdown").classList.add("hidden"); state.novitaTab = "updates"; handleDockNav("novita"); });
     $("btn-open-admin").addEventListener("click", () => { $("user-dropdown").classList.add("hidden"); state.novitaTab = "admin"; handleDockNav("novita"); });
     $("btn-logout-dropdown").addEventListener("click", async () => {
       $("user-dropdown").classList.add("hidden");
+      stopAudio(true);
       if (FB.auth) await FB.auth.signOut().catch(() => {});
       try {
         localStorage.removeItem("dirigente_code_session_v1");
@@ -1202,6 +1239,8 @@
       $("loginForm").reset();
       closeModals();
       if (state.activeView === "view-studio") renderStudio();
+      else if (state.activeView === "view-indice") renderIndice();
+      else if (state.activeView === "view-novita") renderNovita();
     });
 
     renderWelcome();
