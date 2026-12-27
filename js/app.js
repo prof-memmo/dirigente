@@ -133,11 +133,32 @@
     };
   }
 
+  function saveNavState() {
+    try {
+      localStorage.setItem("dirigente_nav_state_v1", JSON.stringify({
+        activeView: state.activeView,
+        studyMode: state.studyMode,
+        selectedId: state.selectedId,
+        novitaTab: state.novitaTab,
+        areaFilter: state.areaFilter
+      }));
+    } catch (_) {}
+  }
+
+  function loadNavState() {
+    try {
+      const raw = localStorage.getItem("dirigente_nav_state_v1");
+      if (!raw) return null;
+      return JSON.parse(raw);
+    } catch (_) { return null; }
+  }
+
   // ---------------- SPA VIEWS & DOCK BAR ----------------
   function showView(viewId) {
     state.activeView = viewId;
     document.querySelectorAll(".view").forEach(v => v.classList.toggle("active", v.id === viewId));
     syncDockIndicators();
+    saveNavState();
     window.scrollTo({ top: 0, behavior: "instant" });
   }
 
@@ -537,7 +558,7 @@
     }).join("") || `<p style="color:#475569;padding:16px;">Nessuna scheda corrisponde a «${esc(state.searchQuery)}».</p>`;
 
     $("area-chips").querySelectorAll("[data-select-area]").forEach(btn => {
-      btn.addEventListener("click", () => { state.areaFilter = btn.dataset.selectArea; renderIndice(); });
+      btn.addEventListener("click", () => { state.areaFilter = btn.dataset.selectArea; saveNavState(); renderIndice(); });
     });
     $("catalog-grid").querySelectorAll("[data-open-scheda]").forEach(btn => {
       btn.addEventListener("click", () => openScheda(btn.dataset.openScheda));
@@ -892,7 +913,7 @@
     }
 
     container.innerHTML = tabs + inner;
-    container.querySelectorAll("[data-ntab]").forEach(b => b.addEventListener("click", () => { state.novitaTab = b.dataset.ntab; renderNovita(); }));
+    container.querySelectorAll("[data-ntab]").forEach(b => b.addEventListener("click", () => { state.novitaTab = b.dataset.ntab; saveNavState(); renderNovita(); }));
     container.querySelectorAll("[data-select-norm]").forEach(b => b.addEventListener("click", () => { state.selectedNorm = b.dataset.selectNorm; renderNovita(); }));
     container.querySelectorAll("[data-faq-area]").forEach(b => b.addEventListener("click", () => { state.faqAreaFilter = b.dataset.faqArea; renderNovita(); }));
     container.querySelectorAll("[data-faq-verdict]").forEach(b => b.addEventListener("click", () => { state.faqVerdictFilter = b.dataset.faqVerdict; renderNovita(); }));
@@ -993,6 +1014,7 @@
       if (state.activeView === "view-studio" && state.selectedId) {
         syncDockIndicators();
         renderStudio();
+        saveNavState();
         window.scrollTo({ top: 0, behavior: "instant" });
       } else {
         state.selectedId = state.selectedId || localStorage.getItem("dirigente_last_scheda") || "001";
@@ -1119,10 +1141,18 @@
     $("btn-logout-dropdown").addEventListener("click", async () => {
       $("user-dropdown").classList.add("hidden");
       if (FB.auth) await FB.auth.signOut().catch(() => {});
-      try { localStorage.removeItem("dirigente_code_session_v1"); } catch (_) {}
+      try {
+        localStorage.removeItem("dirigente_code_session_v1");
+        localStorage.removeItem("dirigente_nav_state_v1");
+      } catch (_) {}
       state.user = null;
+      state.selectedId = null;
+      state.studyMode = "completo";
+      state.areaFilter = "ALL";
       updateUserHeaderUI();
-      handleDockNav("home");
+      showView("view-welcome");
+      renderWelcome();
+      try { localStorage.removeItem("dirigente_nav_state_v1"); } catch (_) {}
     });
 
     $("closeLoginModalBtn").addEventListener("click", closeModals);
@@ -1175,7 +1205,29 @@
     });
 
     renderWelcome();
-    if (state.selectedId) openScheda(state.selectedId);
+    if (state.selectedId) {
+      // Deep-link da QR Code (?scheda=XXX)
+      openScheda(state.selectedId);
+    } else {
+      // Ripristina esattamente l'ultima pagina / modalità aperta prima del reload
+      const saved = loadNavState();
+      if (saved) {
+        if (saved.studyMode && ["completo", "mappe", "discorsiva"].includes(saved.studyMode)) state.studyMode = saved.studyMode;
+        if (saved.areaFilter) state.areaFilter = saved.areaFilter;
+        if (saved.novitaTab) state.novitaTab = saved.novitaTab;
+        if (saved.selectedId && state.schedeById[saved.selectedId]) state.selectedId = saved.selectedId;
+        if (saved.activeView === "view-studio" && state.selectedId) {
+          showView("view-studio");
+          renderStudio();
+        } else if (saved.activeView === "view-indice") {
+          showView("view-indice");
+          renderIndice();
+        } else if (saved.activeView === "view-novita") {
+          showView("view-novita");
+          renderNovita();
+        }
+      }
+    }
 
     if (FB.auth) {
       FB.auth.onAuthStateChanged(async (fbUser) => {
