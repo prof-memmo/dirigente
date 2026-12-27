@@ -58,6 +58,33 @@
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;");
 
+  const CODE_HASHES = {
+    "d0f5ff8437087aa2": { role: "admin", defaultName: "PROF. MEMMO" },
+    "c833b052fff3037c": { role: "user", defaultName: "PROFILO AUTORIZZATO" }
+  };
+  let deferredInstallPrompt = null;
+
+  function hashAccessCode(raw) {
+    const s = "pm-ds-2027:" + String(raw || "").trim().toUpperCase();
+    let v1 = 2166136261 >>> 0;
+    let v2 = 0x9e3779b9 >>> 0;
+    for (let i = 0; i < s.length; i++) {
+      const c = s.charCodeAt(i);
+      v1 = Math.imul(v1 ^ c, 16777619) >>> 0;
+      v2 = Math.imul(v2 ^ (c * 31), 2246822519) >>> 0;
+    }
+    return v1.toString(16).padStart(8, "0") + v2.toString(16).padStart(8, "0");
+  }
+
+  function loadCodeSession() {
+    try {
+      const raw = localStorage.getItem("dirigente_code_session_v1");
+      if (!raw) return;
+      const obj = JSON.parse(raw);
+      if (obj && obj.authorized) state.user = obj;
+    } catch (_) {}
+  }
+
   function isAuthorizedForContent() {
     if (FB.isLocalHost) return true;
     return Boolean(state.user && state.user.authorized);
@@ -896,6 +923,42 @@
     }
     const title = $("guide-modal-title");
     const body = $("miniguida-body");
+    if (kind === "invita") {
+      const shareUrl = "https://prof-memmo.github.io/dirigente/";
+      const shareText = "Dai un'occhiata a Mappe del Dirigente Scolastico 2027 (manuale discorsivo, mappe visive, audio integrato e domande operative): " + shareUrl;
+      const encText = encodeURIComponent(shareText);
+      const encSub = encodeURIComponent("Mappe del Dirigente Scolastico 2027");
+      title.innerHTML = `${SVG.mail} Invita un Collega`;
+      body.innerHTML = `
+        <p style="margin:0 0 6px;">Condividi il link di <strong>Mappe del Dirigente</strong> con un collega che prepara il concorso:</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:4px;">
+          <a href="https://wa.me/?text=${encText}" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="text-decoration:none;">WhatsApp</a>
+          <a href="mailto:?subject=${encSub}&body=${encText}" class="btn btn-blue" style="text-decoration:none;">Email</a>
+          <button type="button" id="btnCopyDirigenteLink" class="btn" style="grid-column:1 / -1;">Copia link (${shareUrl})</button>
+        </div>
+        <div id="copyLinkFeedback" class="auth-msg ok hidden" style="margin-top:6px;">Link copiato negli appunti!</div>`;
+      $("miniguida-modal").classList.remove("hidden");
+      document.body.classList.add("modal-open");
+      const copyBtn = $("btnCopyDirigenteLink");
+      if (copyBtn) {
+        copyBtn.addEventListener("click", () => {
+          if (navigator.clipboard) navigator.clipboard.writeText(shareUrl).catch(() => {});
+          const fb = $("copyLinkFeedback");
+          if (fb) fb.classList.remove("hidden");
+        });
+      }
+      return;
+    }
+    if (kind === "installa") {
+      title.innerHTML = `${SVG.compass} Installa App sul Telefono`;
+      body.innerHTML = `
+        <div><strong>Su iPhone / iPad (Safari):</strong> tocca il pulsante <em>Condividi</em> (quadrato con freccia in alto) in basso e seleziona <strong>«Aggiungi alla schermata Home»</strong>.</div>
+        <div><strong>Su Android (Chrome):</strong> tocca il menu <strong>⋮</strong> in alto a destra e seleziona <strong>«Installa app»</strong> (o <em>Aggiungi a schermata Home</em>).</div>
+        <div><strong>Su Computer (Chrome / Edge):</strong> clicca l'icona di installazione nella barra degli indirizzi in alto a destra.</div>`;
+      $("miniguida-modal").classList.remove("hidden");
+      document.body.classList.add("modal-open");
+      return;
+    }
     title.innerHTML = `${SVG.compass} Miniguida · Dirigente 2027`;
     body.innerHTML = `
       <div><strong>1 · Indice:</strong> apri <em>Indice</em> dalla barra in basso per cercare una scheda o filtrare per Area.</div>
@@ -924,9 +987,15 @@
     state.updates = [...(state.data.novita_base || [])];
 
     parseQueryParams();
+    loadCodeSession();
     loadLocalState();
     updateUserHeaderUI();
     syncDockIndicators();
+
+    window.addEventListener("beforeinstallprompt", (e) => {
+      e.preventDefault();
+      deferredInstallPrompt = e;
+    });
 
     $("btnHomeBrand").addEventListener("click", () => handleDockNav("home"));
     $("btnCenterLogo").addEventListener("click", () => handleDockNav("home"));
@@ -938,12 +1007,26 @@
       if (!e.target.closest(".user-menu-container")) $("user-dropdown").classList.add("hidden");
     });
     $("btn-open-login").addEventListener("click", openLoginModal);
+    $("btn-share-colleague").addEventListener("click", () => {
+      openInfoModal("invita");
+    });
+    $("btn-install-pwa").addEventListener("click", async () => {
+      $("user-dropdown").classList.add("hidden");
+      if (deferredInstallPrompt) {
+        deferredInstallPrompt.prompt();
+        await deferredInstallPrompt.userChoice.catch(() => {});
+        deferredInstallPrompt = null;
+      } else {
+        openInfoModal("installa");
+      }
+    });
     $("btn-open-miniguida").addEventListener("click", () => openInfoModal("miniguida"));
     $("btn-open-novita-dd").addEventListener("click", () => { $("user-dropdown").classList.add("hidden"); state.novitaTab = "updates"; handleDockNav("novita"); });
     $("btn-open-admin").addEventListener("click", () => { $("user-dropdown").classList.add("hidden"); state.novitaTab = "admin"; handleDockNav("novita"); });
     $("btn-logout-dropdown").addEventListener("click", async () => {
       $("user-dropdown").classList.add("hidden");
       if (FB.auth) await FB.auth.signOut().catch(() => {});
+      try { localStorage.removeItem("dirigente_code_session_v1"); } catch (_) {}
       state.user = null;
       updateUserHeaderUI();
       handleDockNav("home");
@@ -971,35 +1054,29 @@
     $("miniCloseBtn").addEventListener("click", () => stopAudio(true));
     $("miniPlayerInfo").addEventListener("click", () => { if (state.audio.activeId) openScheda(state.audio.activeId); });
 
-    $("loginForm").addEventListener("submit", async (e) => {
+    $("loginForm").addEventListener("submit", (e) => {
       e.preventDefault();
       const msg = $("authMessage");
       msg.classList.remove("hidden", "err", "ok");
-      if (!FB.auth) {
+      const rawCode = ($("loginCode").value || "").trim();
+      const customName = ($("loginName").value || "").trim();
+      const match = CODE_HASHES[hashAccessCode(rawCode)];
+      if (!match) {
         msg.classList.add("err");
-        msg.textContent = "Firebase non raggiungibile (verifica connessione internet).";
+        msg.textContent = "Codice personale non valido. Verifica e riprova.";
         return;
       }
-      $("loginSubmitBtn").disabled = true;
-      try {
-        const cred = await FB.auth.signInWithEmailAndPassword($("loginEmail").value.trim(), $("loginPassword").value);
-        const check = await FB.checkAuthorization(cred.user);
-        if (!check.authorized) {
-          await FB.auth.signOut();
-          msg.classList.add("err");
-          msg.textContent = "Email non ancora abilitata per Dirigente 2027. Contatta il Prof. Memmo.";
-        } else {
-          state.user = { uid: cred.user.uid, email: cred.user.email, nome: check.nome, role: check.role, authorized: true };
-          updateUserHeaderUI();
-          closeModals();
-          if (state.activeView === "view-studio") renderStudio();
-        }
-      } catch (err) {
-        msg.classList.add("err");
-        msg.textContent = "Credenziali non valide (" + (err.code || err.message) + ").";
-      } finally {
-        $("loginSubmitBtn").disabled = false;
-      }
+      state.user = {
+        uid: "code-" + match.role,
+        nome: customName || match.defaultName,
+        role: match.role,
+        authorized: true
+      };
+      try { localStorage.setItem("dirigente_code_session_v1", JSON.stringify(state.user)); } catch (_) {}
+      updateUserHeaderUI();
+      $("loginForm").reset();
+      closeModals();
+      if (state.activeView === "view-studio") renderStudio();
     });
 
     renderWelcome();

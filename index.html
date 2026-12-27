@@ -22,7 +22,7 @@
 
   <!-- FontAwesome CDN -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-  <link rel="stylesheet" href="css/app.css?v=20261227_v7" />
+  <link rel="stylesheet" href="css/app.css?v=20261227_v8" />
 
   <!-- Firebase SDKs Compat (sito indipendente) -->
   <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
@@ -84,7 +84,15 @@
           </div>
 
           <button type="button" class="dropdown-pill-btn btn-login-primary" id="btn-open-login">
-            <svg class="pm-ico" viewBox="0 0 24 24"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg> Accedi
+            <svg class="pm-ico" viewBox="0 0 24 24"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg> Accedi con Codice
+          </button>
+
+          <button type="button" class="dropdown-pill-btn" id="btn-share-colleague">
+            <svg class="pm-ico" viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg> Invita un Collega
+          </button>
+
+          <button type="button" class="dropdown-pill-btn" id="btn-install-pwa">
+            <svg class="pm-ico" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg> Installa App
           </button>
 
           <button type="button" class="dropdown-pill-btn" id="btn-open-novita-dd">
@@ -92,11 +100,7 @@
           </button>
 
           <button type="button" class="dropdown-pill-btn hidden" id="btn-open-admin">
-            <svg class="pm-ico" viewBox="0 0 24 24"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg> Regia Admin &amp; Whitelist
-          </button>
-
-          <button type="button" class="dropdown-pill-btn hidden" id="btn-install-pwa">
-            <svg class="pm-ico" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg> Installa App sul Telefono
+            <svg class="pm-ico" viewBox="0 0 24 24"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg> Regia Admin
           </button>
 
           <div class="dropdown-bottom-row">
@@ -269,24 +273,24 @@
   </nav>
 
   <!-- =========================================================================
-       MODALE LOGIN PROFILO AUTORIZZATO
+       MODALE ACCESSO CON CODICE PERSONALE
        ========================================================================= -->
   <div id="login-modal" class="modal-overlay hidden no-print" role="dialog" aria-modal="true" aria-labelledby="login-modal-title">
     <div class="modal-card">
       <button type="button" class="modal-close-btn" id="closeLoginModalBtn" aria-label="Chiudi"><svg class="pm-ico" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
       <div style="text-align:center;margin-bottom:14px;">
         <img src="assets/prof_memmo_dark.png" alt="Prof. Memmo" style="height:54px;object-fit:contain;" />
-        <h2 id="login-modal-title" style="margin:8px 0 4px;font-size:1.15rem;color:#1d4ed8;">Accesso Profilo Autorizzato</h2>
-        <p style="margin:0;font-size:13px;color:#475569;font-family:var(--font-body);">Accedi una sola volta sul telefono: resterai connesso per aprire subito ogni QR Code del manuale.</p>
+        <h2 id="login-modal-title" style="margin:8px 0 4px;font-size:1.15rem;color:#1d4ed8;">Accesso con Codice Personale</h2>
+        <p style="margin:0;font-size:13px;color:#475569;font-family:var(--font-body);">Inserisci il tuo codice una sola volta: resterai connesso sul dispositivo per aprire subito ogni QR Code.</p>
       </div>
       <form id="loginForm" class="auth-form">
         <div>
-          <label for="loginEmail">Email autorizzata</label>
-          <input id="loginEmail" type="email" autocomplete="email" placeholder="nome.cognome@esempio.it" required />
+          <label for="loginName">Il tuo nome (opzionale)</label>
+          <input id="loginName" type="text" autocomplete="name" placeholder="Es. Mario Rossi" />
         </div>
         <div>
-          <label for="loginPassword">Password</label>
-          <input id="loginPassword" type="password" autocomplete="current-password" placeholder="••••••••" required />
+          <label for="loginCode">Codice personale</label>
+          <input id="loginCode" type="password" autocomplete="off" placeholder="Inserisci il codice personale" required />
         </div>
         <button id="loginSubmitBtn" type="submit" class="dropdown-pill-btn btn-login-primary" style="margin-top:4px;">
           <svg class="pm-ico" viewBox="0 0 24 24"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg> Accedi
@@ -311,9 +315,9 @@
 
   <!-- Modali Legali Ufficiali Prof. Memmo (identiche a tutti i tuoi siti) + fallback offline locale -->
   <script src="https://prof-memmo.github.io/prof-memmo-gestione-siti/shared/legal-modal.js?v=20261020_legal"></script>
-  <script src="data/manuale-data.js?v=20261227_v7"></script>
-  <script src="js/firebase-config.js?v=20261227_v7"></script>
-  <script src="js/legal-modal.js?v=20261227_v7"></script>
-  <script src="js/app.js?v=20261227_v7"></script>
+  <script src="data/manuale-data.js?v=20261227_v8"></script>
+  <script src="js/firebase-config.js?v=20261227_v8"></script>
+  <script src="js/legal-modal.js?v=20261227_v8"></script>
+  <script src="js/app.js?v=20261227_v8"></script>
 </body>
 </html>

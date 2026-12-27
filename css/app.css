@@ -108,9 +108,9 @@ img { max-width: 100%; height: auto; object-fit: contain; }
   min-height: 44px;
 }
 .header-game-logo {
-  height: 56px;
+  height: 52px;
   width: auto;
-  max-width: 270px;
+  max-width: 240px;
   background: transparent;
   object-fit: contain;
   flex-shrink: 0;
@@ -318,12 +318,12 @@ body.has-mini-player .main-container { padding-bottom: 170px; }
   box-shadow: none;
 }
 .welcome-hero-logo {
-  height: clamp(150px, 21dvh, 205px);
+  height: clamp(290px, 41dvh, 360px);
   width: auto;
-  max-width: 88%;
+  max-width: 90%;
   object-fit: contain;
   display: block;
-  margin: 0 auto 6px;
+  margin: 0 auto 4px;
   transition: transform 0.22s ease;
 }
 .welcome-hero-logo:hover { transform: scale(1.02); }
@@ -943,7 +943,7 @@ body.has-mini-player .main-container { padding-bottom: 170px; }
   .header-prof-logo { height: 38px; }
   .user-trigger-text { display: none; }
   .user-menu-trigger { padding: 4px 10px 4px 4px; gap: 6px; }
-  .welcome-hero-logo { height: 175px; }
+  .welcome-hero-logo { height: 235px; }
   .aree-grid { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 440px) {
