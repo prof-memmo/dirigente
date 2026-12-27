@@ -45,15 +45,20 @@
   -webkit-tap-highlight-color: transparent;
 }
 
-html, body {
+html {
+  background-color: var(--bg-base);
+  min-height: 100%;
+}
+body {
   background-color: var(--bg-base);
   color: var(--text-main);
   font-family: var(--font-body);
-  min-height: 100dvh;
-  overflow-x: hidden;
+  min-height: 100vh;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
+  display: flex;
+  flex-direction: column;
 }
-body { display: flex; flex-direction: column; }
 body.modal-open { overflow: hidden; }
 button, input, select, textarea { font-family: inherit; }
 
@@ -826,7 +831,7 @@ body.has-mini-player .main-container { padding-bottom: 170px; }
   position: fixed;
   left: 50%;
   transform: translateX(-50%);
-  bottom: calc(72px + env(safe-area-inset-bottom, 0px));
+  bottom: 72px;
   width: min(560px, calc(100% - 20px));
   height: 54px;
   background: #0b3a30;
@@ -846,23 +851,34 @@ body.has-mini-player .main-container { padding-bottom: 170px; }
 .mini-player-sub { font-size: 10.8px; opacity: 0.88; }
 
 /* ==========================================
-   BOTTOM DOCK NAVIGATION BAR (IDENTICA AI TUOI SITI + SAFE AREA iOS)
+   BOTTOM DOCK NAVIGATION BAR (FISSA AL PIXEL SU SAFARI + SAFE AREA SOLO IN PWA)
    ========================================== */
 .bottom-bar {
   position: fixed;
   bottom: 0;
   left: 0;
+  right: 0;
   width: 100%;
-  min-height: 64px;
-  height: calc(64px + env(safe-area-inset-bottom, 0px));
+  height: 64px;
   background: #ffffff;
   border-top: 1px solid var(--border-light);
   box-shadow: 0 -4px 16px rgba(15, 23, 42, 0.06);
   display: flex;
   justify-content: space-evenly;
   align-items: center;
-  padding: 0 6px env(safe-area-inset-bottom, 0px) 6px;
+  padding: 0 6px;
   z-index: 999;
+  transform: translate3d(0, 0, 0);
+  -webkit-transform: translate3d(0, 0, 0);
+}
+@media all and (display-mode: standalone) {
+  .bottom-bar {
+    height: calc(64px + env(safe-area-inset-bottom, 0px));
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  .mini-player {
+    bottom: calc(72px + env(safe-area-inset-bottom, 0px));
+  }
 }
 .tab-item {
   display: flex;
@@ -908,7 +924,9 @@ body.has-mini-player .main-container { padding-bottom: 170px; }
     height: 68px;
     bottom: 20px;
     left: 50%;
+    right: auto;
     transform: translateX(-50%);
+    -webkit-transform: translateX(-50%);
     border-radius: 40px;
     background: rgba(255, 255, 255, 0.94);
     backdrop-filter: blur(16px);
