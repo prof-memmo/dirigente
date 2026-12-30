@@ -675,22 +675,22 @@
           <span class="badge" style="background:#0d5e49;color:#fff;font-size:11.5px;padding:4px 12px;">🗺️ MAPPA VISIVA A4 · SCHEDA ${sc.id}</span>
         </div>
         <div class="map-hero-row">
-          <div class="mini-card blue"><h4>🔍 Concetto chiave</h4><div>${m.concetto_chiave}</div></div>
+          <div class="mini-card blue"><h4>🔍 Quadro normativo</h4><div>${m.concetto_chiave}</div></div>
           <div class="map-hero-center">
             <img src="${sc.hero}" alt="Illustrazione scheda ${sc.id}" />
             <div class="map-hero-cap">${esc(sc.sottotitolo_visual)}</div>
           </div>
-          <div class="mini-card yellow"><h4>💡 Idea centrale</h4><div>${m.idea_centrale}</div></div>
+          <div class="mini-card yellow"><h4>💡 Il principio guida</h4><div>${m.idea_centrale}</div></div>
         </div>
         <div class="map-grid">${m.blocchi.map(b => `<div class="mini-card ${b.colore || "green"}"><h4>${esc(b.titolo)}</h4><div>${b.testo}</div></div>`).join("")}</div>
         <div class="map-grid">
-          <div class="mini-card coral"><h4>📝 Come cade nella prova</h4><div>${m.come_cade}</div></div>
-          <div class="mini-card coral"><h4>⚠️ Occhio alla trappola</h4><div>${m.trappola}</div></div>
+          <div class="mini-card coral"><h4>📝 Focus concorso</h4><div>${m.come_cade}</div></div>
+          <div class="mini-card coral"><h4>⚠️ Errore da evitare</h4><div>${m.trappola}</div></div>
         </div>
         <div class="map-grid">
-          <div class="mini-card blue"><h4>🧠 Passo mentale</h4><div><strong>${esc(m.passo_mentale)}</strong></div></div>
-          <div class="mini-card yellow"><h4>⏱️ Ricorda al volo</h4><div><strong>${esc(m.ricorda_al_volo)}</strong></div></div>
-          <div class="mini-card purple"><h4>📌 Per fissare</h4><div>${esc(m.per_fissare.domanda)}<br/><strong>→ ${esc(m.per_fissare.risposta)}</strong></div></div>
+          <div class="mini-card blue"><h4>🧠 Sequenza logica</h4><div><strong>${esc(m.passo_mentale)}</strong></div></div>
+          <div class="mini-card yellow"><h4>⏱️ Formula lampo</h4><div class="map-formula-text">${esc(m.ricorda_al_volo)}</div></div>
+          <div class="mini-card purple"><h4>📌 Domanda lampo</h4><div>${esc(m.per_fissare.domanda)}<br/><strong>→ ${esc(m.per_fissare.risposta)}</strong></div></div>
         </div>
         <div style="margin-top:10px;text-align:center;font-size:12px;font-weight:800;color:#14472c;">Fonte: ${esc(m.fonte)}</div>
       </section>`;
@@ -923,7 +923,7 @@
               <div><label>Scheda da aggiornare (scritta + mappa)</label><select id="admSchedaId">${state.data.schede.map(s => `<option value="${s.id}">${s.id} · ${esc(s.titolo.slice(0, 62))}</option>`).join("")}</select></div>
               <div><label>Titolo avviso novità</label><input id="admTitle" required placeholder="Es. Modifica art. X per effetto della Legge..." /></div>
               <div><label>Cosa è cambiato (banner sulla scheda)</label><textarea id="admReason" rows="2" required></textarea></div>
-              <div><label>Nuovo «Concetto chiave» nella Mappa (opzionale)</label><textarea id="admMapPatch" rows="2"></textarea></div>
+              <div><label>Nuovo «Quadro normativo» nella Mappa (opzionale)</label><textarea id="admMapPatch" rows="2"></textarea></div>
               <div><label>Nuova «Versione tecnica» nella Guida (opzionale)</label><textarea id="admTechPatch" rows="2"></textarea></div>
               <button type="submit" class="btn btn-coral">Pubblica Aggiornamento Live</button>
             </form>
